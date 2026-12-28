@@ -1,0 +1,38 @@
+=== HarvestIQ Release 1.0 Run Started: 20261226_171051 ===
+
+--- STEP: INGEST ---
+Found 12 client file(s):
+PGA_gul_2025_12.csv: raw=580 | loaded=0 | corrected=308 | quarantined=272 | ok=True
+PGA_gul_2026_01.csv: raw=594 | loaded=0 | corrected=318 | quarantined=276 | ok=True
+PGA_gul_2026_02.csv: raw=604 | loaded=0 | corrected=337 | quarantined=267 | ok=True
+PGA_gul_2026_03.csv: raw=442 | loaded=0 | corrected=235 | quarantined=207 | ok=True
+PGA_gul_2026_04.csv: raw=327 | loaded=0 | corrected=181 | quarantined=146 | ok=True
+PGA_gul_2026_05.csv: raw=249 | loaded=0 | corrected=133 | quarantined=116 | ok=True
+PGA_gul_2026_06.csv: raw=126 | loaded=0 | corrected=75 | quarantined=51 | ok=True
+PGA_gul_2026_07.csv: raw=116 | loaded=0 | corrected=59 | quarantined=57 | ok=True
+PGA_gul_2026_08.csv: raw=128 | loaded=0 | corrected=69 | quarantined=59 | ok=True
+PGA_gul_2026_09.csv: raw=241 | loaded=0 | corrected=129 | quarantined=112 | ok=True
+PGA_gul_2026_10.csv: raw=323 | loaded=0 | corrected=169 | quarantined=154 | ok=True
+PGA_gul_2026_11.csv: raw=524 | loaded=0 | corrected=313 | quarantined=211 | ok=True
+Saved clean Parquet (2326 rows) to C:\Users\abhin\Documents\Logic-Veda\HarvestIQ-Phase-1-Team-9\data\clean\auctions_clean.parquet
+
+--- STEP: VALIDATE ---
+VALIDATION PASSED: 2326 clean rows verified across 12 files.
+
+--- STEP: LOAD_PUBLIC_PRICES ---
+Reading public prices from: 35985678-0d79-46b4-9ed6-6f13308a1d24_74f08b0084481c9c9bd7a71bacc52687.csv
+Public prices loaded: raw=254, dup_dates_removed=16, outside_window=21, clean_saved=217 -> C:\Users\abhin\Documents\Logic-Veda\HarvestIQ-Phase-1-Team-9\data\clean\public_prices_clean.parquet
+Missing calendar dates logged: 148 -> C:\Users\abhin\Documents\Logic-Veda\HarvestIQ-Phase-1-Team-9\data\clean\public_missing_days.csv
+
+--- STEP: BUILD_SQL ---
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+    import duckdb, pathlib; con = duckdb.connect('data/clean/harvestiq.duckdb'); [con.execute(f.read_text()) for f in sorted(pathlib.Path('sql').glob('*.sql'))]; con.close()
+                                                                                  ~~~~~~~~~~~^^^^^^^^^^^^^^^
+_duckdb.BinderException: Binder Error: Referenced column "remarks" not found in FROM clause!
+Candidate bindings: "market_raw", "pack", "hamali_rs", "grade", "rate_per_qtl"
+
+LINE 26:     remarks,
+             ^^^^^^^
+
+[FAILED] Step BUILD_SQL exited with code 1. Log: logs\run_20261226_171051.log

@@ -1,0 +1,67 @@
+=== HarvestIQ Release 1.0 Run Started: 20261226_131254 ===
+
+--- STEP: INGEST ---
+
+=== INGESTION RECONCILIATION ===
+        source_file  raw_rows  loaded  loaded_with_correction  quarantined  check_reconciled
+PGA_gul_2025_12.csv       580       0                     574            6              True
+PGA_gul_2026_01.csv       594       0                     585            9              True
+PGA_gul_2026_02.csv       604       0                     599            5              True
+PGA_gul_2026_03.csv       442       0                     438            4              True
+PGA_gul_2026_04.csv       327       0                     321            6              True
+PGA_gul_2026_05.csv       249       0                     242            7              True
+PGA_gul_2026_06.csv       126       0                     121            5              True
+PGA_gul_2026_07.csv       116       0                     109            7              True
+PGA_gul_2026_08.csv       128       0                     124            4              True
+PGA_gul_2026_09.csv       241       0                     239            2              True
+PGA_gul_2026_10.csv       323       0                     319            4              True
+PGA_gul_2026_11.csv       524       0                     519            5              True
+
+Clean Parquet : 4190 rows -> C:\Users\abhin\Documents\Logic-Veda\HarvestIQ-Phase-1-Team-9\data\clean\auctions_clean.parquet
+Quarantine CSV: 64 rows -> C:\Users\abhin\Documents\Logic-Veda\HarvestIQ-Phase-1-Team-9\data\quarantine\quarantine.csv
+Recon CSV     : C:\Users\abhin\Documents\Logic-Veda\HarvestIQ-Phase-1-Team-9\data\clean\reconciliation.csv
+
+--- STEP: VALIDATE ---
+VALIDATION PASSED: 4190 clean rows passed all schema, PII, reconciliation, and DEC-005 (Powder) checks.
+
+--- STEP: LOAD_PUBLIC_PRICES ---
+Reading public prices from: 35985678-0d79-46b4-9ed6-6f13308a1d24_74f08b0084481c9c9bd7a71bacc52687.csv
+Public prices loaded: raw=254, dup_dates_removed=16, outside_window=21, clean_saved=217 -> C:\Users\abhin\Documents\Logic-Veda\HarvestIQ-Phase-1-Team-9\data\clean\public_prices_clean.parquet
+Missing trading days logged: 148 -> C:\Users\abhin\Documents\Logic-Veda\HarvestIQ-Phase-1-Team-9\data\clean\public_missing_days.csv
+
+--- STEP: BUILD_SQL ---
+
+--- STEP: BUILD_METRICS ---
+=== METRICS BUILT (SINGLE SOURCE OF TRUTH) ===
+                    table_name
+         metric_powder_summary
+     metric_r12_price_fairness
+  metric_r13_commission_hamali
+metric_r14_r16_r17_trader_dues
+           metric_r15_arrivals
+
+--- STEP: TESTS ---
+============================= test session starts =============================
+platform win32 -- Python 3.13.7, pytest-9.2.0, pluggy-1.7.0 -- C:\Users\abhin\Documents\Logic-Veda\HarvestIQ-Phase-1-Team-9\.venv\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: C:\Users\abhin\Documents\Logic-Veda\HarvestIQ-Phase-1-Team-9
+plugins: anyio-4.16.0, typeguard-4.7.0
+collecting ... collected 13 items
+
+tests/test_acceptance.py::test_end_to_end_reconciliation_and_hand_calc_commission PASSED [  7%]
+tests/test_transforms.py::test_parse_date_day_first PASSED               [ 15%]
+tests/test_transforms.py::test_standardize_qty_to_qtl[10-Qtl-10.0] PASSED [ 23%]
+tests/test_transforms.py::test_standardize_qty_to_qtl[10-Box-3.0] PASSED [ 30%]
+tests/test_transforms.py::test_standardize_qty_to_qtl[5-Rawa-1.5] PASSED [ 38%]
+tests/test_transforms.py::test_standardize_qty_to_qtl[900-Kg-9.0] PASSED [ 46%]
+tests/test_transforms.py::test_standardize_qty_to_qtl[3000-kg-30.0] PASSED [ 53%]
+tests/test_transforms.py::test_standardize_qty_rejects_invalid PASSED    [ 61%]
+tests/test_transforms.py::test_standardize_rate_to_qtl PASSED            [ 69%]
+tests/test_transforms.py::test_compute_hamali_rules PASSED               [ 76%]
+tests/test_transforms.py::test_parse_numeric PASSED                      [ 84%]
+tests/test_transforms.py::test_make_code_is_deterministic_and_hides_pii PASSED [ 92%]
+tests/test_transforms.py::test_marker_lists_populated PASSED             [100%]
+
+============================= 13 passed in 0.76s ==============================
+
+=== Run COMPLETED successfully. Log saved to: logs\run_20261226_131254.log ===

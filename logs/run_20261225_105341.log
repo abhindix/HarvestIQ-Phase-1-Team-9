@@ -1,0 +1,35 @@
+=== HarvestIQ Release 1.0 Run Started: 20261225_105341 ===
+
+--- STEP: INGEST ---
+No client CSV/XLSX files found in /app/C:/Users/abhin/Documents/Logic-Veda/HarvestIQ-Phase-1-Team-9/data/raw/PGA_gul_patti_Dec25_Nov26
+
+--- STEP: VALIDATE ---
+/app/pipeline/validate.py:12: FutureWarning: Importing pandas-specific classes and functions from the
+top-level pandera module will be **removed in a future version of pandera**.
+If you're using pandera to validate pandas objects, we highly recommend updating
+your import:
+
+```
+# old import
+import pandera as pa
+
+# new import
+import pandera.pandas as pa
+```
+
+If you're using pandera to validate objects from other compatible libraries
+like pyspark or polars, see the supported libraries section of the documentation
+for more information on how to import pandera:
+
+https://pandera.readthedocs.io/en/stable/supported_libraries.html
+
+To disable this warning, set the environment variable:
+
+```
+export DISABLE_PANDERA_IMPORT_WARNING=True
+```
+
+  AUCTIONS_SCHEMA = DataFrameSchema(
+VALIDATION FAILED: C:/Users/abhin/Documents/Logic-Veda/HarvestIQ-Phase-1-Team-9/data/clean/auctions_clean.parquet not found. Run `python pipeline/ingest.py` first.
+
+[FAILED] Step VALIDATE exited with code 1. Log: logs/run_20261225_105341.log

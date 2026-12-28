@@ -1,0 +1,12 @@
+=== HarvestIQ Release 1.0 Run Started: 20261226_165709 ===
+
+--- STEP: INGEST ---
+Traceback (most recent call last):
+  File "C:\Users\abhin\Documents\Logic-Veda\HarvestIQ-Phase-1-Team-9\pipeline\ingest.py", line 340, in <module>
+    main()
+    ~~~~^^
+  File "C:\Users\abhin\Documents\Logic-Veda\HarvestIQ-Phase-1-Team-9\pipeline\ingest.py", line 316, in main
+    raise FileNotFoundError(f"No PGA_gul_* CSV/XLSX files found in {RAW_DIR}")
+FileNotFoundError: No PGA_gul_* CSV/XLSX files found in C:\Users\abhin\Documents\Logic-Veda\HarvestIQ-Phase-1-Team-9\data\raw
+
+[FAILED] Step INGEST exited with code 1. Log: logs\run_20261226_165709.log

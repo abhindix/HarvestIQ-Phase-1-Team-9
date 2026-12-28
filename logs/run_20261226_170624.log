@@ -1,0 +1,64 @@
+=== HarvestIQ Release 1.0 Run Started: 20261226_170624 ===
+
+--- STEP: INGEST ---
+Found 12 client file(s):
+PGA_gul_2025_12.csv: raw=580 | loaded=0 | corrected=99 | quarantined=481 | ok=True
+PGA_gul_2026_01.csv: raw=594 | loaded=0 | corrected=95 | quarantined=499 | ok=True
+PGA_gul_2026_02.csv: raw=604 | loaded=0 | corrected=105 | quarantined=499 | ok=True
+PGA_gul_2026_03.csv: raw=442 | loaded=0 | corrected=87 | quarantined=355 | ok=True
+PGA_gul_2026_04.csv: raw=327 | loaded=0 | corrected=64 | quarantined=263 | ok=True
+PGA_gul_2026_05.csv: raw=249 | loaded=0 | corrected=45 | quarantined=204 | ok=True
+PGA_gul_2026_06.csv: raw=126 | loaded=0 | corrected=32 | quarantined=94 | ok=True
+PGA_gul_2026_07.csv: raw=116 | loaded=0 | corrected=24 | quarantined=92 | ok=True
+PGA_gul_2026_08.csv: raw=128 | loaded=0 | corrected=16 | quarantined=112 | ok=True
+PGA_gul_2026_09.csv: raw=241 | loaded=0 | corrected=46 | quarantined=195 | ok=True
+PGA_gul_2026_10.csv: raw=323 | loaded=0 | corrected=56 | quarantined=267 | ok=True
+PGA_gul_2026_11.csv: raw=524 | loaded=0 | corrected=110 | quarantined=414 | ok=True
+Saved clean Parquet (779 rows) to C:\Users\abhin\Documents\Logic-Veda\HarvestIQ-Phase-1-Team-9\data\clean\auctions_clean.parquet
+
+--- STEP: VALIDATE ---
+C:\Users\abhin\Documents\Logic-Veda\HarvestIQ-Phase-1-Team-9\pipeline\validate.py:32: FutureWarning: Importing pandas-specific classes and functions from the
+top-level pandera module will be **removed in a future version of pandera**.
+If you're using pandera to validate pandas objects, we highly recommend updating
+your import:
+
+```
+# old import
+import pandera as pa
+
+# new import
+import pandera.pandas as pa
+```
+
+If you're using pandera to validate objects from other compatible libraries
+like pyspark or polars, see the supported libraries section of the documentation
+for more information on how to import pandera:
+
+https://pandera.readthedocs.io/en/stable/supported_libraries.html
+
+To disable this warning, set the environment variable:
+
+```
+export DISABLE_PANDERA_IMPORT_WARNING=True
+```
+
+  SCHEMA = DataFrameSchema(
+VALIDATION PASSED: 779 clean rows verified across 12 files.
+
+--- STEP: LOAD_PUBLIC_PRICES ---
+Reading public prices from: 35985678-0d79-46b4-9ed6-6f13308a1d24_74f08b0084481c9c9bd7a71bacc52687.csv
+Public prices loaded: raw=254, dup_dates_removed=16, outside_window=21, clean_saved=217 -> C:\Users\abhin\Documents\Logic-Veda\HarvestIQ-Phase-1-Team-9\data\clean\public_prices_clean.parquet
+Missing calendar dates logged: 148 -> C:\Users\abhin\Documents\Logic-Veda\HarvestIQ-Phase-1-Team-9\data\clean\public_missing_days.csv
+
+--- STEP: BUILD_SQL ---
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+    import duckdb, pathlib; con = duckdb.connect('data/clean/harvestiq.duckdb'); [con.execute(f.read_text()) for f in sorted(pathlib.Path('sql').glob('*.sql'))]; con.close()
+                                                                                  ~~~~~~~~~~~^^^^^^^^^^^^^^^
+_duckdb.BinderException: Binder Error: Referenced column "market_raw" not found in FROM clause!
+Candidate bindings: "compare_with_agmarknet", "party_code", "rate_per_qtl", "pay_date", "pack"
+
+LINE 25:     market_raw,
+             ^^^^^^^^^^
+
+[FAILED] Step BUILD_SQL exited with code 1. Log: logs\run_20261226_170624.log
