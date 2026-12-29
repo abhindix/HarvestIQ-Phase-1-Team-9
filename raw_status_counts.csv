@@ -1,0 +1,9 @@
+phase,status,row_count
+initial,,4254
+initial,loaded,0
+initial,loaded_with_correction,0
+initial,set_aside,0
+final,,0
+final,loaded,0
+final,loaded_with_correction,4005
+final,set_aside,249
