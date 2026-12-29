@@ -1,0 +1,13 @@
+source_file,raw_rows,loaded,loaded_with_correction,quarantined,check_reconciled
+PGA_gul_2025_12.csv,580,0,539,41,True
+PGA_gul_2026_01.csv,594,0,560,34,True
+PGA_gul_2026_02.csv,604,0,577,27,True
+PGA_gul_2026_03.csv,442,0,416,26,True
+PGA_gul_2026_04.csv,327,0,302,25,True
+PGA_gul_2026_05.csv,249,0,233,16,True
+PGA_gul_2026_06.csv,126,0,120,6,True
+PGA_gul_2026_07.csv,116,0,103,13,True
+PGA_gul_2026_08.csv,128,0,121,7,True
+PGA_gul_2026_09.csv,241,0,227,14,True
+PGA_gul_2026_10.csv,323,0,305,18,True
+PGA_gul_2026_11.csv,524,0,506,18,True
