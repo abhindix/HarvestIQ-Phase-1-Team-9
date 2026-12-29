@@ -1,0 +1,217 @@
+source_file,column,rule,total_rows,valid_rows,invalid_rows,status
+PGA_gul_2025_12.csv,TXN_NO,Nonblank transaction identifier.,580,580,0,PASS
+PGA_gul_2025_12.csv,TXN_DATE,Required date parseable by the supplied date parser.,580,580,0,PASS
+PGA_gul_2025_12.csv,TYPE,Recognized ingestion transaction type or synonym.,580,580,0,PASS
+PGA_gul_2025_12.csv,PARTY_CODE,"Nonblank code matching ASCII letters, digits, underscore or hyphen after uppercasing.",580,545,35,WARN
+PGA_gul_2025_12.csv,PARTY_NAME,Optional text.,580,580,0,PASS
+PGA_gul_2025_12.csv,MOBILE,"Optional phone text: digits, spaces, parentheses and hyphens, with an optional leading plus; at least one digit.",580,580,0,PASS
+PGA_gul_2025_12.csv,VILLAGE,Optional text.,580,580,0,PASS
+PGA_gul_2025_12.csv,VARIETY,Nonblank variety recognized by the supplied pack normalizer.,580,580,0,PASS
+PGA_gul_2025_12.csv,GRADE,Nonblank grade recognized by the supplied grade normalizer.,580,580,0,PASS
+PGA_gul_2025_12.csv,QTY,Required finite positive number parsed by the supplied number parser.,580,580,0,PASS
+PGA_gul_2025_12.csv,UNIT,Nonblank unit recognized by the supplied quantity converter.,580,580,0,PASS
+PGA_gul_2025_12.csv,RATE,Required finite positive number parsed by the supplied number parser.,580,580,0,PASS
+PGA_gul_2025_12.csv,AMOUNT,Optional finite nonnegative number parsed by the supplied number parser.,580,580,0,PASS
+PGA_gul_2025_12.csv,MARKET,Optional text.,580,580,0,PASS
+PGA_gul_2025_12.csv,PAY_DATE,Optional date parseable by the supplied date parser.,580,580,0,PASS
+PGA_gul_2025_12.csv,REMARKS,Optional text.,580,580,0,PASS
+PGA_gul_2025_12.csv,COMMISSION,Optional finite nonnegative number parsed by the supplied number parser.,580,580,0,PASS
+PGA_gul_2025_12.csv,HAMALI,Optional finite nonnegative number parsed by the supplied number parser.,580,580,0,PASS
+PGA_gul_2026_01.csv,TXN_NO,Nonblank transaction identifier.,594,594,0,PASS
+PGA_gul_2026_01.csv,TXN_DATE,Required date parseable by the supplied date parser.,594,594,0,PASS
+PGA_gul_2026_01.csv,TYPE,Recognized ingestion transaction type or synonym.,594,594,0,PASS
+PGA_gul_2026_01.csv,PARTY_CODE,"Nonblank code matching ASCII letters, digits, underscore or hyphen after uppercasing.",594,568,26,WARN
+PGA_gul_2026_01.csv,PARTY_NAME,Optional text.,594,594,0,PASS
+PGA_gul_2026_01.csv,MOBILE,"Optional phone text: digits, spaces, parentheses and hyphens, with an optional leading plus; at least one digit.",594,594,0,PASS
+PGA_gul_2026_01.csv,VILLAGE,Optional text.,594,594,0,PASS
+PGA_gul_2026_01.csv,VARIETY,Nonblank variety recognized by the supplied pack normalizer.,594,594,0,PASS
+PGA_gul_2026_01.csv,GRADE,Nonblank grade recognized by the supplied grade normalizer.,594,594,0,PASS
+PGA_gul_2026_01.csv,QTY,Required finite positive number parsed by the supplied number parser.,594,594,0,PASS
+PGA_gul_2026_01.csv,UNIT,Nonblank unit recognized by the supplied quantity converter.,594,594,0,PASS
+PGA_gul_2026_01.csv,RATE,Required finite positive number parsed by the supplied number parser.,594,594,0,PASS
+PGA_gul_2026_01.csv,AMOUNT,Optional finite nonnegative number parsed by the supplied number parser.,594,594,0,PASS
+PGA_gul_2026_01.csv,MARKET,Optional text.,594,594,0,PASS
+PGA_gul_2026_01.csv,PAY_DATE,Optional date parseable by the supplied date parser.,594,590,4,WARN
+PGA_gul_2026_01.csv,REMARKS,Optional text.,594,594,0,PASS
+PGA_gul_2026_01.csv,COMMISSION,Optional finite nonnegative number parsed by the supplied number parser.,594,594,0,PASS
+PGA_gul_2026_01.csv,HAMALI,Optional finite nonnegative number parsed by the supplied number parser.,594,594,0,PASS
+PGA_gul_2026_02.csv,TXN_NO,Nonblank transaction identifier.,604,604,0,PASS
+PGA_gul_2026_02.csv,TXN_DATE,Required date parseable by the supplied date parser.,604,604,0,PASS
+PGA_gul_2026_02.csv,TYPE,Recognized ingestion transaction type or synonym.,604,604,0,PASS
+PGA_gul_2026_02.csv,PARTY_CODE,"Nonblank code matching ASCII letters, digits, underscore or hyphen after uppercasing.",604,580,24,WARN
+PGA_gul_2026_02.csv,PARTY_NAME,Optional text.,604,604,0,PASS
+PGA_gul_2026_02.csv,MOBILE,"Optional phone text: digits, spaces, parentheses and hyphens, with an optional leading plus; at least one digit.",604,604,0,PASS
+PGA_gul_2026_02.csv,VILLAGE,Optional text.,604,604,0,PASS
+PGA_gul_2026_02.csv,VARIETY,Nonblank variety recognized by the supplied pack normalizer.,604,604,0,PASS
+PGA_gul_2026_02.csv,GRADE,Nonblank grade recognized by the supplied grade normalizer.,604,604,0,PASS
+PGA_gul_2026_02.csv,QTY,Required finite positive number parsed by the supplied number parser.,604,604,0,PASS
+PGA_gul_2026_02.csv,UNIT,Nonblank unit recognized by the supplied quantity converter.,604,604,0,PASS
+PGA_gul_2026_02.csv,RATE,Required finite positive number parsed by the supplied number parser.,604,604,0,PASS
+PGA_gul_2026_02.csv,AMOUNT,Optional finite nonnegative number parsed by the supplied number parser.,604,604,0,PASS
+PGA_gul_2026_02.csv,MARKET,Optional text.,604,604,0,PASS
+PGA_gul_2026_02.csv,PAY_DATE,Optional date parseable by the supplied date parser.,604,604,0,PASS
+PGA_gul_2026_02.csv,REMARKS,Optional text.,604,604,0,PASS
+PGA_gul_2026_02.csv,COMMISSION,Optional finite nonnegative number parsed by the supplied number parser.,604,604,0,PASS
+PGA_gul_2026_02.csv,HAMALI,Optional finite nonnegative number parsed by the supplied number parser.,604,604,0,PASS
+PGA_gul_2026_03.csv,TXN_NO,Nonblank transaction identifier.,442,442,0,PASS
+PGA_gul_2026_03.csv,TXN_DATE,Required date parseable by the supplied date parser.,442,442,0,PASS
+PGA_gul_2026_03.csv,TYPE,Recognized ingestion transaction type or synonym.,442,442,0,PASS
+PGA_gul_2026_03.csv,PARTY_CODE,"Nonblank code matching ASCII letters, digits, underscore or hyphen after uppercasing.",442,418,24,WARN
+PGA_gul_2026_03.csv,PARTY_NAME,Optional text.,442,442,0,PASS
+PGA_gul_2026_03.csv,MOBILE,"Optional phone text: digits, spaces, parentheses and hyphens, with an optional leading plus; at least one digit.",442,442,0,PASS
+PGA_gul_2026_03.csv,VILLAGE,Optional text.,442,442,0,PASS
+PGA_gul_2026_03.csv,VARIETY,Nonblank variety recognized by the supplied pack normalizer.,442,442,0,PASS
+PGA_gul_2026_03.csv,GRADE,Nonblank grade recognized by the supplied grade normalizer.,442,442,0,PASS
+PGA_gul_2026_03.csv,QTY,Required finite positive number parsed by the supplied number parser.,442,442,0,PASS
+PGA_gul_2026_03.csv,UNIT,Nonblank unit recognized by the supplied quantity converter.,442,442,0,PASS
+PGA_gul_2026_03.csv,RATE,Required finite positive number parsed by the supplied number parser.,442,442,0,PASS
+PGA_gul_2026_03.csv,AMOUNT,Optional finite nonnegative number parsed by the supplied number parser.,442,442,0,PASS
+PGA_gul_2026_03.csv,MARKET,Optional text.,442,442,0,PASS
+PGA_gul_2026_03.csv,PAY_DATE,Optional date parseable by the supplied date parser.,442,442,0,PASS
+PGA_gul_2026_03.csv,REMARKS,Optional text.,442,442,0,PASS
+PGA_gul_2026_03.csv,COMMISSION,Optional finite nonnegative number parsed by the supplied number parser.,442,442,0,PASS
+PGA_gul_2026_03.csv,HAMALI,Optional finite nonnegative number parsed by the supplied number parser.,442,442,0,PASS
+PGA_gul_2026_04.csv,TXN_NO,Nonblank transaction identifier.,327,327,0,PASS
+PGA_gul_2026_04.csv,TXN_DATE,Required date parseable by the supplied date parser.,327,327,0,PASS
+PGA_gul_2026_04.csv,TYPE,Recognized ingestion transaction type or synonym.,327,327,0,PASS
+PGA_gul_2026_04.csv,PARTY_CODE,"Nonblank code matching ASCII letters, digits, underscore or hyphen after uppercasing.",327,308,19,WARN
+PGA_gul_2026_04.csv,PARTY_NAME,Optional text.,327,327,0,PASS
+PGA_gul_2026_04.csv,MOBILE,"Optional phone text: digits, spaces, parentheses and hyphens, with an optional leading plus; at least one digit.",327,327,0,PASS
+PGA_gul_2026_04.csv,VILLAGE,Optional text.,327,327,0,PASS
+PGA_gul_2026_04.csv,VARIETY,Nonblank variety recognized by the supplied pack normalizer.,327,327,0,PASS
+PGA_gul_2026_04.csv,GRADE,Nonblank grade recognized by the supplied grade normalizer.,327,327,0,PASS
+PGA_gul_2026_04.csv,QTY,Required finite positive number parsed by the supplied number parser.,327,327,0,PASS
+PGA_gul_2026_04.csv,UNIT,Nonblank unit recognized by the supplied quantity converter.,327,327,0,PASS
+PGA_gul_2026_04.csv,RATE,Required finite positive number parsed by the supplied number parser.,327,327,0,PASS
+PGA_gul_2026_04.csv,AMOUNT,Optional finite nonnegative number parsed by the supplied number parser.,327,327,0,PASS
+PGA_gul_2026_04.csv,MARKET,Optional text.,327,327,0,PASS
+PGA_gul_2026_04.csv,PAY_DATE,Optional date parseable by the supplied date parser.,327,327,0,PASS
+PGA_gul_2026_04.csv,REMARKS,Optional text.,327,327,0,PASS
+PGA_gul_2026_04.csv,COMMISSION,Optional finite nonnegative number parsed by the supplied number parser.,327,327,0,PASS
+PGA_gul_2026_04.csv,HAMALI,Optional finite nonnegative number parsed by the supplied number parser.,327,327,0,PASS
+PGA_gul_2026_05.csv,TXN_NO,Nonblank transaction identifier.,249,249,0,PASS
+PGA_gul_2026_05.csv,TXN_DATE,Required date parseable by the supplied date parser.,249,249,0,PASS
+PGA_gul_2026_05.csv,TYPE,Recognized ingestion transaction type or synonym.,249,249,0,PASS
+PGA_gul_2026_05.csv,PARTY_CODE,"Nonblank code matching ASCII letters, digits, underscore or hyphen after uppercasing.",249,240,9,WARN
+PGA_gul_2026_05.csv,PARTY_NAME,Optional text.,249,249,0,PASS
+PGA_gul_2026_05.csv,MOBILE,"Optional phone text: digits, spaces, parentheses and hyphens, with an optional leading plus; at least one digit.",249,249,0,PASS
+PGA_gul_2026_05.csv,VILLAGE,Optional text.,249,249,0,PASS
+PGA_gul_2026_05.csv,VARIETY,Nonblank variety recognized by the supplied pack normalizer.,249,249,0,PASS
+PGA_gul_2026_05.csv,GRADE,Nonblank grade recognized by the supplied grade normalizer.,249,249,0,PASS
+PGA_gul_2026_05.csv,QTY,Required finite positive number parsed by the supplied number parser.,249,249,0,PASS
+PGA_gul_2026_05.csv,UNIT,Nonblank unit recognized by the supplied quantity converter.,249,249,0,PASS
+PGA_gul_2026_05.csv,RATE,Required finite positive number parsed by the supplied number parser.,249,249,0,PASS
+PGA_gul_2026_05.csv,AMOUNT,Optional finite nonnegative number parsed by the supplied number parser.,249,249,0,PASS
+PGA_gul_2026_05.csv,MARKET,Optional text.,249,249,0,PASS
+PGA_gul_2026_05.csv,PAY_DATE,Optional date parseable by the supplied date parser.,249,249,0,PASS
+PGA_gul_2026_05.csv,REMARKS,Optional text.,249,249,0,PASS
+PGA_gul_2026_05.csv,COMMISSION,Optional finite nonnegative number parsed by the supplied number parser.,249,249,0,PASS
+PGA_gul_2026_05.csv,HAMALI,Optional finite nonnegative number parsed by the supplied number parser.,249,249,0,PASS
+PGA_gul_2026_06.csv,TXN_NO,Nonblank transaction identifier.,126,126,0,PASS
+PGA_gul_2026_06.csv,TXN_DATE,Required date parseable by the supplied date parser.,126,126,0,PASS
+PGA_gul_2026_06.csv,TYPE,Recognized ingestion transaction type or synonym.,126,126,0,PASS
+PGA_gul_2026_06.csv,PARTY_CODE,"Nonblank code matching ASCII letters, digits, underscore or hyphen after uppercasing.",126,125,1,WARN
+PGA_gul_2026_06.csv,PARTY_NAME,Optional text.,126,126,0,PASS
+PGA_gul_2026_06.csv,MOBILE,"Optional phone text: digits, spaces, parentheses and hyphens, with an optional leading plus; at least one digit.",126,126,0,PASS
+PGA_gul_2026_06.csv,VILLAGE,Optional text.,126,126,0,PASS
+PGA_gul_2026_06.csv,VARIETY,Nonblank variety recognized by the supplied pack normalizer.,126,126,0,PASS
+PGA_gul_2026_06.csv,GRADE,Nonblank grade recognized by the supplied grade normalizer.,126,126,0,PASS
+PGA_gul_2026_06.csv,QTY,Required finite positive number parsed by the supplied number parser.,126,126,0,PASS
+PGA_gul_2026_06.csv,UNIT,Nonblank unit recognized by the supplied quantity converter.,126,126,0,PASS
+PGA_gul_2026_06.csv,RATE,Required finite positive number parsed by the supplied number parser.,126,126,0,PASS
+PGA_gul_2026_06.csv,AMOUNT,Optional finite nonnegative number parsed by the supplied number parser.,126,126,0,PASS
+PGA_gul_2026_06.csv,MARKET,Optional text.,126,126,0,PASS
+PGA_gul_2026_06.csv,PAY_DATE,Optional date parseable by the supplied date parser.,126,126,0,PASS
+PGA_gul_2026_06.csv,REMARKS,Optional text.,126,126,0,PASS
+PGA_gul_2026_06.csv,COMMISSION,Optional finite nonnegative number parsed by the supplied number parser.,126,126,0,PASS
+PGA_gul_2026_06.csv,HAMALI,Optional finite nonnegative number parsed by the supplied number parser.,126,126,0,PASS
+PGA_gul_2026_07.csv,TXN_NO,Nonblank transaction identifier.,116,116,0,PASS
+PGA_gul_2026_07.csv,TXN_DATE,Required date parseable by the supplied date parser.,116,116,0,PASS
+PGA_gul_2026_07.csv,TYPE,Recognized ingestion transaction type or synonym.,116,116,0,PASS
+PGA_gul_2026_07.csv,PARTY_CODE,"Nonblank code matching ASCII letters, digits, underscore or hyphen after uppercasing.",116,110,6,WARN
+PGA_gul_2026_07.csv,PARTY_NAME,Optional text.,116,116,0,PASS
+PGA_gul_2026_07.csv,MOBILE,"Optional phone text: digits, spaces, parentheses and hyphens, with an optional leading plus; at least one digit.",116,116,0,PASS
+PGA_gul_2026_07.csv,VILLAGE,Optional text.,116,116,0,PASS
+PGA_gul_2026_07.csv,VARIETY,Nonblank variety recognized by the supplied pack normalizer.,116,116,0,PASS
+PGA_gul_2026_07.csv,GRADE,Nonblank grade recognized by the supplied grade normalizer.,116,116,0,PASS
+PGA_gul_2026_07.csv,QTY,Required finite positive number parsed by the supplied number parser.,116,116,0,PASS
+PGA_gul_2026_07.csv,UNIT,Nonblank unit recognized by the supplied quantity converter.,116,116,0,PASS
+PGA_gul_2026_07.csv,RATE,Required finite positive number parsed by the supplied number parser.,116,116,0,PASS
+PGA_gul_2026_07.csv,AMOUNT,Optional finite nonnegative number parsed by the supplied number parser.,116,116,0,PASS
+PGA_gul_2026_07.csv,MARKET,Optional text.,116,116,0,PASS
+PGA_gul_2026_07.csv,PAY_DATE,Optional date parseable by the supplied date parser.,116,116,0,PASS
+PGA_gul_2026_07.csv,REMARKS,Optional text.,116,116,0,PASS
+PGA_gul_2026_07.csv,COMMISSION,Optional finite nonnegative number parsed by the supplied number parser.,116,116,0,PASS
+PGA_gul_2026_07.csv,HAMALI,Optional finite nonnegative number parsed by the supplied number parser.,116,116,0,PASS
+PGA_gul_2026_08.csv,TXN_NO,Nonblank transaction identifier.,128,128,0,PASS
+PGA_gul_2026_08.csv,TXN_DATE,Required date parseable by the supplied date parser.,128,128,0,PASS
+PGA_gul_2026_08.csv,TYPE,Recognized ingestion transaction type or synonym.,128,128,0,PASS
+PGA_gul_2026_08.csv,PARTY_CODE,"Nonblank code matching ASCII letters, digits, underscore or hyphen after uppercasing.",128,125,3,WARN
+PGA_gul_2026_08.csv,PARTY_NAME,Optional text.,128,128,0,PASS
+PGA_gul_2026_08.csv,MOBILE,"Optional phone text: digits, spaces, parentheses and hyphens, with an optional leading plus; at least one digit.",128,128,0,PASS
+PGA_gul_2026_08.csv,VILLAGE,Optional text.,128,128,0,PASS
+PGA_gul_2026_08.csv,VARIETY,Nonblank variety recognized by the supplied pack normalizer.,128,128,0,PASS
+PGA_gul_2026_08.csv,GRADE,Nonblank grade recognized by the supplied grade normalizer.,128,128,0,PASS
+PGA_gul_2026_08.csv,QTY,Required finite positive number parsed by the supplied number parser.,128,128,0,PASS
+PGA_gul_2026_08.csv,UNIT,Nonblank unit recognized by the supplied quantity converter.,128,128,0,PASS
+PGA_gul_2026_08.csv,RATE,Required finite positive number parsed by the supplied number parser.,128,128,0,PASS
+PGA_gul_2026_08.csv,AMOUNT,Optional finite nonnegative number parsed by the supplied number parser.,128,128,0,PASS
+PGA_gul_2026_08.csv,MARKET,Optional text.,128,128,0,PASS
+PGA_gul_2026_08.csv,PAY_DATE,Optional date parseable by the supplied date parser.,128,128,0,PASS
+PGA_gul_2026_08.csv,REMARKS,Optional text.,128,128,0,PASS
+PGA_gul_2026_08.csv,COMMISSION,Optional finite nonnegative number parsed by the supplied number parser.,128,128,0,PASS
+PGA_gul_2026_08.csv,HAMALI,Optional finite nonnegative number parsed by the supplied number parser.,128,128,0,PASS
+PGA_gul_2026_09.csv,TXN_NO,Nonblank transaction identifier.,241,241,0,PASS
+PGA_gul_2026_09.csv,TXN_DATE,Required date parseable by the supplied date parser.,241,241,0,PASS
+PGA_gul_2026_09.csv,TYPE,Recognized ingestion transaction type or synonym.,241,241,0,PASS
+PGA_gul_2026_09.csv,PARTY_CODE,"Nonblank code matching ASCII letters, digits, underscore or hyphen after uppercasing.",241,229,12,WARN
+PGA_gul_2026_09.csv,PARTY_NAME,Optional text.,241,241,0,PASS
+PGA_gul_2026_09.csv,MOBILE,"Optional phone text: digits, spaces, parentheses and hyphens, with an optional leading plus; at least one digit.",241,241,0,PASS
+PGA_gul_2026_09.csv,VILLAGE,Optional text.,241,241,0,PASS
+PGA_gul_2026_09.csv,VARIETY,Nonblank variety recognized by the supplied pack normalizer.,241,241,0,PASS
+PGA_gul_2026_09.csv,GRADE,Nonblank grade recognized by the supplied grade normalizer.,241,241,0,PASS
+PGA_gul_2026_09.csv,QTY,Required finite positive number parsed by the supplied number parser.,241,241,0,PASS
+PGA_gul_2026_09.csv,UNIT,Nonblank unit recognized by the supplied quantity converter.,241,241,0,PASS
+PGA_gul_2026_09.csv,RATE,Required finite positive number parsed by the supplied number parser.,241,241,0,PASS
+PGA_gul_2026_09.csv,AMOUNT,Optional finite nonnegative number parsed by the supplied number parser.,241,241,0,PASS
+PGA_gul_2026_09.csv,MARKET,Optional text.,241,241,0,PASS
+PGA_gul_2026_09.csv,PAY_DATE,Optional date parseable by the supplied date parser.,241,241,0,PASS
+PGA_gul_2026_09.csv,REMARKS,Optional text.,241,241,0,PASS
+PGA_gul_2026_09.csv,COMMISSION,Optional finite nonnegative number parsed by the supplied number parser.,241,241,0,PASS
+PGA_gul_2026_09.csv,HAMALI,Optional finite nonnegative number parsed by the supplied number parser.,241,241,0,PASS
+PGA_gul_2026_10.csv,TXN_NO,Nonblank transaction identifier.,323,323,0,PASS
+PGA_gul_2026_10.csv,TXN_DATE,Required date parseable by the supplied date parser.,323,323,0,PASS
+PGA_gul_2026_10.csv,TYPE,Recognized ingestion transaction type or synonym.,323,323,0,PASS
+PGA_gul_2026_10.csv,PARTY_CODE,"Nonblank code matching ASCII letters, digits, underscore or hyphen after uppercasing.",323,309,14,WARN
+PGA_gul_2026_10.csv,PARTY_NAME,Optional text.,323,323,0,PASS
+PGA_gul_2026_10.csv,MOBILE,"Optional phone text: digits, spaces, parentheses and hyphens, with an optional leading plus; at least one digit.",323,323,0,PASS
+PGA_gul_2026_10.csv,VILLAGE,Optional text.,323,323,0,PASS
+PGA_gul_2026_10.csv,VARIETY,Nonblank variety recognized by the supplied pack normalizer.,323,323,0,PASS
+PGA_gul_2026_10.csv,GRADE,Nonblank grade recognized by the supplied grade normalizer.,323,323,0,PASS
+PGA_gul_2026_10.csv,QTY,Required finite positive number parsed by the supplied number parser.,323,323,0,PASS
+PGA_gul_2026_10.csv,UNIT,Nonblank unit recognized by the supplied quantity converter.,323,323,0,PASS
+PGA_gul_2026_10.csv,RATE,Required finite positive number parsed by the supplied number parser.,323,323,0,PASS
+PGA_gul_2026_10.csv,AMOUNT,Optional finite nonnegative number parsed by the supplied number parser.,323,323,0,PASS
+PGA_gul_2026_10.csv,MARKET,Optional text.,323,323,0,PASS
+PGA_gul_2026_10.csv,PAY_DATE,Optional date parseable by the supplied date parser.,323,323,0,PASS
+PGA_gul_2026_10.csv,REMARKS,Optional text.,323,323,0,PASS
+PGA_gul_2026_10.csv,COMMISSION,Optional finite nonnegative number parsed by the supplied number parser.,323,323,0,PASS
+PGA_gul_2026_10.csv,HAMALI,Optional finite nonnegative number parsed by the supplied number parser.,323,323,0,PASS
+PGA_gul_2026_11.csv,TXN_NO,Nonblank transaction identifier.,524,524,0,PASS
+PGA_gul_2026_11.csv,TXN_DATE,Required date parseable by the supplied date parser.,524,524,0,PASS
+PGA_gul_2026_11.csv,TYPE,Recognized ingestion transaction type or synonym.,524,524,0,PASS
+PGA_gul_2026_11.csv,PARTY_CODE,"Nonblank code matching ASCII letters, digits, underscore or hyphen after uppercasing.",524,509,15,WARN
+PGA_gul_2026_11.csv,PARTY_NAME,Optional text.,524,524,0,PASS
+PGA_gul_2026_11.csv,MOBILE,"Optional phone text: digits, spaces, parentheses and hyphens, with an optional leading plus; at least one digit.",524,524,0,PASS
+PGA_gul_2026_11.csv,VILLAGE,Optional text.,524,524,0,PASS
+PGA_gul_2026_11.csv,VARIETY,Nonblank variety recognized by the supplied pack normalizer.,524,524,0,PASS
+PGA_gul_2026_11.csv,GRADE,Nonblank grade recognized by the supplied grade normalizer.,524,524,0,PASS
+PGA_gul_2026_11.csv,QTY,Required finite positive number parsed by the supplied number parser.,524,524,0,PASS
+PGA_gul_2026_11.csv,UNIT,Nonblank unit recognized by the supplied quantity converter.,524,524,0,PASS
+PGA_gul_2026_11.csv,RATE,Required finite positive number parsed by the supplied number parser.,524,524,0,PASS
+PGA_gul_2026_11.csv,AMOUNT,Optional finite nonnegative number parsed by the supplied number parser.,524,524,0,PASS
+PGA_gul_2026_11.csv,MARKET,Optional text.,524,524,0,PASS
+PGA_gul_2026_11.csv,PAY_DATE,Optional date parseable by the supplied date parser.,524,524,0,PASS
+PGA_gul_2026_11.csv,REMARKS,Optional text.,524,524,0,PASS
+PGA_gul_2026_11.csv,COMMISSION,Optional finite nonnegative number parsed by the supplied number parser.,524,524,0,PASS
+PGA_gul_2026_11.csv,HAMALI,Optional finite nonnegative number parsed by the supplied number parser.,524,524,0,PASS
