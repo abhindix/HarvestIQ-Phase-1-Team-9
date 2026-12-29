@@ -1,0 +1,66 @@
+=== HarvestIQ Release 1.0 Run Started: 20261225_154510 ===
+
+--- STEP: INGEST ---
+C:\Users\abhin\Documents\Logic-Veda\HarvestIQ-Phase-1-Team-9\pipeline\ingest.py:73: UserWarning: Parsing dates in %Y-%m-%d format when dayfirst=True was specified. Pass `dayfirst=False` or specify a format to silence this warning.
+  dt = pd.to_datetime(s, dayfirst=True, errors="coerce")
+C:\Users\abhin\Documents\Logic-Veda\HarvestIQ-Phase-1-Team-9\pipeline\ingest.py:73: UserWarning: Parsing dates in %Y-%m-%d format when dayfirst=True was specified. Pass `dayfirst=False` or specify a format to silence this warning.
+  dt = pd.to_datetime(s, dayfirst=True, errors="coerce")
+C:\Users\abhin\Documents\Logic-Veda\HarvestIQ-Phase-1-Team-9\pipeline\ingest.py:73: UserWarning: Parsing dates in %Y-%m-%d format when dayfirst=True was specified. Pass `dayfirst=False` or specify a format to silence this warning.
+  dt = pd.to_datetime(s, dayfirst=True, errors="coerce")
+C:\Users\abhin\Documents\Logic-Veda\HarvestIQ-Phase-1-Team-9\pipeline\ingest.py:73: UserWarning: Parsing dates in %Y-%m-%d format when dayfirst=True was specified. Pass `dayfirst=False` or specify a format to silence this warning.
+  dt = pd.to_datetime(s, dayfirst=True, errors="coerce")
+C:\Users\abhin\Documents\Logic-Veda\HarvestIQ-Phase-1-Team-9\pipeline\ingest.py:73: UserWarning: Parsing dates in %Y-%m-%d format when dayfirst=True was specified. Pass `dayfirst=False` or specify a format to silence this warning.
+  dt = pd.to_datetime(s, dayfirst=True, errors="coerce")
+C:\Users\abhin\Documents\Logic-Veda\HarvestIQ-Phase-1-Team-9\pipeline\ingest.py:73: UserWarning: Parsing dates in %Y-%m-%d format when dayfirst=True was specified. Pass `dayfirst=False` or specify a format to silence this warning.
+  dt = pd.to_datetime(s, dayfirst=True, errors="coerce")
+C:\Users\abhin\Documents\Logic-Veda\HarvestIQ-Phase-1-Team-9\pipeline\ingest.py:73: UserWarning: Parsing dates in %Y-%m-%d format when dayfirst=True was specified. Pass `dayfirst=False` or specify a format to silence this warning.
+  dt = pd.to_datetime(s, dayfirst=True, errors="coerce")
+C:\Users\abhin\Documents\Logic-Veda\HarvestIQ-Phase-1-Team-9\pipeline\ingest.py:73: UserWarning: Parsing dates in %Y-%m-%d format when dayfirst=True was specified. Pass `dayfirst=False` or specify a format to silence this warning.
+  dt = pd.to_datetime(s, dayfirst=True, errors="coerce")
+C:\Users\abhin\Documents\Logic-Veda\HarvestIQ-Phase-1-Team-9\pipeline\ingest.py:73: UserWarning: Parsing dates in %Y-%m-%d format when dayfirst=True was specified. Pass `dayfirst=False` or specify a format to silence this warning.
+  dt = pd.to_datetime(s, dayfirst=True, errors="coerce")
+C:\Users\abhin\Documents\Logic-Veda\HarvestIQ-Phase-1-Team-9\pipeline\ingest.py:73: UserWarning: Parsing dates in %Y-%m-%d format when dayfirst=True was specified. Pass `dayfirst=False` or specify a format to silence this warning.
+  dt = pd.to_datetime(s, dayfirst=True, errors="coerce")
+C:\Users\abhin\Documents\Logic-Veda\HarvestIQ-Phase-1-Team-9\pipeline\ingest.py:73: UserWarning: Parsing dates in %Y-%m-%d format when dayfirst=True was specified. Pass `dayfirst=False` or specify a format to silence this warning.
+  dt = pd.to_datetime(s, dayfirst=True, errors="coerce")
+C:\Users\abhin\Documents\Logic-Veda\HarvestIQ-Phase-1-Team-9\pipeline\ingest.py:73: UserWarning: Parsing dates in %Y-%m-%d format when dayfirst=True was specified. Pass `dayfirst=False` or specify a format to silence this warning.
+  dt = pd.to_datetime(s, dayfirst=True, errors="coerce")
+Traceback (most recent call last):
+  File "C:\Users\abhin\Documents\Logic-Veda\HarvestIQ-Phase-1-Team-9\pipeline\ingest.py", line 323, in <module>
+    process_all()
+    ~~~~~~~~~~~^^
+  File "C:\Users\abhin\Documents\Logic-Veda\HarvestIQ-Phase-1-Team-9\pipeline\ingest.py", line 312, in process_all
+    quarantine_df.to_csv(QUARANTINE_DIR / "quarantine.csv", index=False)
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\abhin\Documents\Logic-Veda\HarvestIQ-Phase-1-Team-9\.venv\Lib\site-packages\pandas\core\generic.py", line 4026, in to_csv
+    return DataFrameRenderer(formatter).to_csv(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        path_or_buf,
+        ^^^^^^^^^^^^
+    ...<14 lines>...
+        storage_options=storage_options,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\abhin\Documents\Logic-Veda\HarvestIQ-Phase-1-Team-9\.venv\Lib\site-packages\pandas\io\formats\format.py", line 1027, in to_csv
+    csv_formatter.save()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\abhin\Documents\Logic-Veda\HarvestIQ-Phase-1-Team-9\.venv\Lib\site-packages\pandas\io\formats\csvs.py", line 251, in save
+    with get_handle(
+         ~~~~~~~~~~^
+        self.filepath_or_buffer,
+        ^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+        storage_options=self.storage_options,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ) as handles:
+    ^
+  File "C:\Users\abhin\Documents\Logic-Veda\HarvestIQ-Phase-1-Team-9\.venv\Lib\site-packages\pandas\io\common.py", line 945, in get_handle
+    handle = open(
+        handle,
+    ...<3 lines>...
+        newline="",
+    )
+PermissionError: [Errno 13] Permission denied: 'C:\\Users\\abhin\\Documents\\Logic-Veda\\HarvestIQ-Phase-1-Team-9\\data\\quarantine\\quarantine.csv'
+
+[FAILED] Step INGEST exited with code 1. Log: logs\run_20261225_154510.log

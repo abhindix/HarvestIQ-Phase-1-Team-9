@@ -1,0 +1,356 @@
+=== HarvestIQ Release 1.0 Run Started: 20261230_001112 ===
+
+--- STEP: INGEST ---
+COLUMN VALIDATION PGA_gul_2025_12.csv | TXN_NO | PASS | valid=580 | invalid=0 | total=580 | Nonblank transaction identifier.
+COLUMN VALIDATION PGA_gul_2025_12.csv | TXN_DATE | PASS | valid=580 | invalid=0 | total=580 | Required date parseable by the supplied date parser.
+COLUMN VALIDATION PGA_gul_2025_12.csv | TYPE | PASS | valid=580 | invalid=0 | total=580 | Recognized ingestion transaction type or synonym.
+COLUMN VALIDATION PGA_gul_2025_12.csv | PARTY_CODE | WARN | valid=545 | invalid=35 | total=580 | Nonblank code matching ASCII letters, digits, underscore or hyphen after uppercasing.
+COLUMN VALIDATION PGA_gul_2025_12.csv | PARTY_NAME | PASS | valid=580 | invalid=0 | total=580 | Optional text.
+COLUMN VALIDATION PGA_gul_2025_12.csv | MOBILE | PASS | valid=580 | invalid=0 | total=580 | Optional phone text: digits, spaces, parentheses and hyphens, with an optional leading plus; at least one digit.
+COLUMN VALIDATION PGA_gul_2025_12.csv | VILLAGE | PASS | valid=580 | invalid=0 | total=580 | Optional text.
+COLUMN VALIDATION PGA_gul_2025_12.csv | VARIETY | PASS | valid=580 | invalid=0 | total=580 | Nonblank variety recognized by the supplied pack normalizer.
+COLUMN VALIDATION PGA_gul_2025_12.csv | GRADE | PASS | valid=580 | invalid=0 | total=580 | Nonblank grade recognized by the supplied grade normalizer.
+COLUMN VALIDATION PGA_gul_2025_12.csv | QTY | PASS | valid=580 | invalid=0 | total=580 | Required finite positive number parsed by the supplied number parser.
+COLUMN VALIDATION PGA_gul_2025_12.csv | UNIT | PASS | valid=580 | invalid=0 | total=580 | Nonblank unit recognized by the supplied quantity converter.
+COLUMN VALIDATION PGA_gul_2025_12.csv | RATE | PASS | valid=580 | invalid=0 | total=580 | Required finite positive number parsed by the supplied number parser.
+COLUMN VALIDATION PGA_gul_2025_12.csv | AMOUNT | PASS | valid=580 | invalid=0 | total=580 | Optional finite nonnegative number parsed by the supplied number parser.
+COLUMN VALIDATION PGA_gul_2025_12.csv | MARKET | PASS | valid=580 | invalid=0 | total=580 | Optional text.
+COLUMN VALIDATION PGA_gul_2025_12.csv | PAY_DATE | PASS | valid=580 | invalid=0 | total=580 | Optional date parseable by the supplied date parser.
+COLUMN VALIDATION PGA_gul_2025_12.csv | REMARKS | PASS | valid=580 | invalid=0 | total=580 | Optional text.
+COLUMN VALIDATION PGA_gul_2025_12.csv | COMMISSION | PASS | valid=580 | invalid=0 | total=580 | Optional finite nonnegative number parsed by the supplied number parser.
+COLUMN VALIDATION PGA_gul_2025_12.csv | HAMALI | PASS | valid=580 | invalid=0 | total=580 | Optional finite nonnegative number parsed by the supplied number parser.
+COLUMN VALIDATION PGA_gul_2026_01.csv | TXN_NO | PASS | valid=594 | invalid=0 | total=594 | Nonblank transaction identifier.
+COLUMN VALIDATION PGA_gul_2026_01.csv | TXN_DATE | PASS | valid=594 | invalid=0 | total=594 | Required date parseable by the supplied date parser.
+COLUMN VALIDATION PGA_gul_2026_01.csv | TYPE | PASS | valid=594 | invalid=0 | total=594 | Recognized ingestion transaction type or synonym.
+COLUMN VALIDATION PGA_gul_2026_01.csv | PARTY_CODE | WARN | valid=568 | invalid=26 | total=594 | Nonblank code matching ASCII letters, digits, underscore or hyphen after uppercasing.
+COLUMN VALIDATION PGA_gul_2026_01.csv | PARTY_NAME | PASS | valid=594 | invalid=0 | total=594 | Optional text.
+COLUMN VALIDATION PGA_gul_2026_01.csv | MOBILE | PASS | valid=594 | invalid=0 | total=594 | Optional phone text: digits, spaces, parentheses and hyphens, with an optional leading plus; at least one digit.
+COLUMN VALIDATION PGA_gul_2026_01.csv | VILLAGE | PASS | valid=594 | invalid=0 | total=594 | Optional text.
+COLUMN VALIDATION PGA_gul_2026_01.csv | VARIETY | PASS | valid=594 | invalid=0 | total=594 | Nonblank variety recognized by the supplied pack normalizer.
+COLUMN VALIDATION PGA_gul_2026_01.csv | GRADE | PASS | valid=594 | invalid=0 | total=594 | Nonblank grade recognized by the supplied grade normalizer.
+COLUMN VALIDATION PGA_gul_2026_01.csv | QTY | PASS | valid=594 | invalid=0 | total=594 | Required finite positive number parsed by the supplied number parser.
+COLUMN VALIDATION PGA_gul_2026_01.csv | UNIT | PASS | valid=594 | invalid=0 | total=594 | Nonblank unit recognized by the supplied quantity converter.
+COLUMN VALIDATION PGA_gul_2026_01.csv | RATE | PASS | valid=594 | invalid=0 | total=594 | Required finite positive number parsed by the supplied number parser.
+COLUMN VALIDATION PGA_gul_2026_01.csv | AMOUNT | PASS | valid=594 | invalid=0 | total=594 | Optional finite nonnegative number parsed by the supplied number parser.
+COLUMN VALIDATION PGA_gul_2026_01.csv | MARKET | PASS | valid=594 | invalid=0 | total=594 | Optional text.
+COLUMN VALIDATION PGA_gul_2026_01.csv | PAY_DATE | WARN | valid=590 | invalid=4 | total=594 | Optional date parseable by the supplied date parser.
+COLUMN VALIDATION PGA_gul_2026_01.csv | REMARKS | PASS | valid=594 | invalid=0 | total=594 | Optional text.
+COLUMN VALIDATION PGA_gul_2026_01.csv | COMMISSION | PASS | valid=594 | invalid=0 | total=594 | Optional finite nonnegative number parsed by the supplied number parser.
+COLUMN VALIDATION PGA_gul_2026_01.csv | HAMALI | PASS | valid=594 | invalid=0 | total=594 | Optional finite nonnegative number parsed by the supplied number parser.
+COLUMN VALIDATION PGA_gul_2026_02.csv | TXN_NO | PASS | valid=604 | invalid=0 | total=604 | Nonblank transaction identifier.
+COLUMN VALIDATION PGA_gul_2026_02.csv | TXN_DATE | PASS | valid=604 | invalid=0 | total=604 | Required date parseable by the supplied date parser.
+COLUMN VALIDATION PGA_gul_2026_02.csv | TYPE | PASS | valid=604 | invalid=0 | total=604 | Recognized ingestion transaction type or synonym.
+COLUMN VALIDATION PGA_gul_2026_02.csv | PARTY_CODE | WARN | valid=580 | invalid=24 | total=604 | Nonblank code matching ASCII letters, digits, underscore or hyphen after uppercasing.
+COLUMN VALIDATION PGA_gul_2026_02.csv | PARTY_NAME | PASS | valid=604 | invalid=0 | total=604 | Optional text.
+COLUMN VALIDATION PGA_gul_2026_02.csv | MOBILE | PASS | valid=604 | invalid=0 | total=604 | Optional phone text: digits, spaces, parentheses and hyphens, with an optional leading plus; at least one digit.
+COLUMN VALIDATION PGA_gul_2026_02.csv | VILLAGE | PASS | valid=604 | invalid=0 | total=604 | Optional text.
+COLUMN VALIDATION PGA_gul_2026_02.csv | VARIETY | PASS | valid=604 | invalid=0 | total=604 | Nonblank variety recognized by the supplied pack normalizer.
+COLUMN VALIDATION PGA_gul_2026_02.csv | GRADE | PASS | valid=604 | invalid=0 | total=604 | Nonblank grade recognized by the supplied grade normalizer.
+COLUMN VALIDATION PGA_gul_2026_02.csv | QTY | PASS | valid=604 | invalid=0 | total=604 | Required finite positive number parsed by the supplied number parser.
+COLUMN VALIDATION PGA_gul_2026_02.csv | UNIT | PASS | valid=604 | invalid=0 | total=604 | Nonblank unit recognized by the supplied quantity converter.
+COLUMN VALIDATION PGA_gul_2026_02.csv | RATE | PASS | valid=604 | invalid=0 | total=604 | Required finite positive number parsed by the supplied number parser.
+COLUMN VALIDATION PGA_gul_2026_02.csv | AMOUNT | PASS | valid=604 | invalid=0 | total=604 | Optional finite nonnegative number parsed by the supplied number parser.
+COLUMN VALIDATION PGA_gul_2026_02.csv | MARKET | PASS | valid=604 | invalid=0 | total=604 | Optional text.
+COLUMN VALIDATION PGA_gul_2026_02.csv | PAY_DATE | PASS | valid=604 | invalid=0 | total=604 | Optional date parseable by the supplied date parser.
+COLUMN VALIDATION PGA_gul_2026_02.csv | REMARKS | PASS | valid=604 | invalid=0 | total=604 | Optional text.
+COLUMN VALIDATION PGA_gul_2026_02.csv | COMMISSION | PASS | valid=604 | invalid=0 | total=604 | Optional finite nonnegative number parsed by the supplied number parser.
+COLUMN VALIDATION PGA_gul_2026_02.csv | HAMALI | PASS | valid=604 | invalid=0 | total=604 | Optional finite nonnegative number parsed by the supplied number parser.
+COLUMN VALIDATION PGA_gul_2026_03.csv | TXN_NO | PASS | valid=442 | invalid=0 | total=442 | Nonblank transaction identifier.
+COLUMN VALIDATION PGA_gul_2026_03.csv | TXN_DATE | PASS | valid=442 | invalid=0 | total=442 | Required date parseable by the supplied date parser.
+COLUMN VALIDATION PGA_gul_2026_03.csv | TYPE | PASS | valid=442 | invalid=0 | total=442 | Recognized ingestion transaction type or synonym.
+COLUMN VALIDATION PGA_gul_2026_03.csv | PARTY_CODE | WARN | valid=418 | invalid=24 | total=442 | Nonblank code matching ASCII letters, digits, underscore or hyphen after uppercasing.
+COLUMN VALIDATION PGA_gul_2026_03.csv | PARTY_NAME | PASS | valid=442 | invalid=0 | total=442 | Optional text.
+COLUMN VALIDATION PGA_gul_2026_03.csv | MOBILE | PASS | valid=442 | invalid=0 | total=442 | Optional phone text: digits, spaces, parentheses and hyphens, with an optional leading plus; at least one digit.
+COLUMN VALIDATION PGA_gul_2026_03.csv | VILLAGE | PASS | valid=442 | invalid=0 | total=442 | Optional text.
+COLUMN VALIDATION PGA_gul_2026_03.csv | VARIETY | PASS | valid=442 | invalid=0 | total=442 | Nonblank variety recognized by the supplied pack normalizer.
+COLUMN VALIDATION PGA_gul_2026_03.csv | GRADE | PASS | valid=442 | invalid=0 | total=442 | Nonblank grade recognized by the supplied grade normalizer.
+COLUMN VALIDATION PGA_gul_2026_03.csv | QTY | PASS | valid=442 | invalid=0 | total=442 | Required finite positive number parsed by the supplied number parser.
+COLUMN VALIDATION PGA_gul_2026_03.csv | UNIT | PASS | valid=442 | invalid=0 | total=442 | Nonblank unit recognized by the supplied quantity converter.
+COLUMN VALIDATION PGA_gul_2026_03.csv | RATE | PASS | valid=442 | invalid=0 | total=442 | Required finite positive number parsed by the supplied number parser.
+COLUMN VALIDATION PGA_gul_2026_03.csv | AMOUNT | PASS | valid=442 | invalid=0 | total=442 | Optional finite nonnegative number parsed by the supplied number parser.
+COLUMN VALIDATION PGA_gul_2026_03.csv | MARKET | PASS | valid=442 | invalid=0 | total=442 | Optional text.
+COLUMN VALIDATION PGA_gul_2026_03.csv | PAY_DATE | PASS | valid=442 | invalid=0 | total=442 | Optional date parseable by the supplied date parser.
+COLUMN VALIDATION PGA_gul_2026_03.csv | REMARKS | PASS | valid=442 | invalid=0 | total=442 | Optional text.
+COLUMN VALIDATION PGA_gul_2026_03.csv | COMMISSION | PASS | valid=442 | invalid=0 | total=442 | Optional finite nonnegative number parsed by the supplied number parser.
+COLUMN VALIDATION PGA_gul_2026_03.csv | HAMALI | PASS | valid=442 | invalid=0 | total=442 | Optional finite nonnegative number parsed by the supplied number parser.
+COLUMN VALIDATION PGA_gul_2026_04.csv | TXN_NO | PASS | valid=327 | invalid=0 | total=327 | Nonblank transaction identifier.
+COLUMN VALIDATION PGA_gul_2026_04.csv | TXN_DATE | PASS | valid=327 | invalid=0 | total=327 | Required date parseable by the supplied date parser.
+COLUMN VALIDATION PGA_gul_2026_04.csv | TYPE | PASS | valid=327 | invalid=0 | total=327 | Recognized ingestion transaction type or synonym.
+COLUMN VALIDATION PGA_gul_2026_04.csv | PARTY_CODE | WARN | valid=308 | invalid=19 | total=327 | Nonblank code matching ASCII letters, digits, underscore or hyphen after uppercasing.
+COLUMN VALIDATION PGA_gul_2026_04.csv | PARTY_NAME | PASS | valid=327 | invalid=0 | total=327 | Optional text.
+COLUMN VALIDATION PGA_gul_2026_04.csv | MOBILE | PASS | valid=327 | invalid=0 | total=327 | Optional phone text: digits, spaces, parentheses and hyphens, with an optional leading plus; at least one digit.
+COLUMN VALIDATION PGA_gul_2026_04.csv | VILLAGE | PASS | valid=327 | invalid=0 | total=327 | Optional text.
+COLUMN VALIDATION PGA_gul_2026_04.csv | VARIETY | PASS | valid=327 | invalid=0 | total=327 | Nonblank variety recognized by the supplied pack normalizer.
+COLUMN VALIDATION PGA_gul_2026_04.csv | GRADE | PASS | valid=327 | invalid=0 | total=327 | Nonblank grade recognized by the supplied grade normalizer.
+COLUMN VALIDATION PGA_gul_2026_04.csv | QTY | PASS | valid=327 | invalid=0 | total=327 | Required finite positive number parsed by the supplied number parser.
+COLUMN VALIDATION PGA_gul_2026_04.csv | UNIT | PASS | valid=327 | invalid=0 | total=327 | Nonblank unit recognized by the supplied quantity converter.
+COLUMN VALIDATION PGA_gul_2026_04.csv | RATE | PASS | valid=327 | invalid=0 | total=327 | Required finite positive number parsed by the supplied number parser.
+COLUMN VALIDATION PGA_gul_2026_04.csv | AMOUNT | PASS | valid=327 | invalid=0 | total=327 | Optional finite nonnegative number parsed by the supplied number parser.
+COLUMN VALIDATION PGA_gul_2026_04.csv | MARKET | PASS | valid=327 | invalid=0 | total=327 | Optional text.
+COLUMN VALIDATION PGA_gul_2026_04.csv | PAY_DATE | PASS | valid=327 | invalid=0 | total=327 | Optional date parseable by the supplied date parser.
+COLUMN VALIDATION PGA_gul_2026_04.csv | REMARKS | PASS | valid=327 | invalid=0 | total=327 | Optional text.
+COLUMN VALIDATION PGA_gul_2026_04.csv | COMMISSION | PASS | valid=327 | invalid=0 | total=327 | Optional finite nonnegative number parsed by the supplied number parser.
+COLUMN VALIDATION PGA_gul_2026_04.csv | HAMALI | PASS | valid=327 | invalid=0 | total=327 | Optional finite nonnegative number parsed by the supplied number parser.
+COLUMN VALIDATION PGA_gul_2026_05.csv | TXN_NO | PASS | valid=249 | invalid=0 | total=249 | Nonblank transaction identifier.
+COLUMN VALIDATION PGA_gul_2026_05.csv | TXN_DATE | PASS | valid=249 | invalid=0 | total=249 | Required date parseable by the supplied date parser.
+COLUMN VALIDATION PGA_gul_2026_05.csv | TYPE | PASS | valid=249 | invalid=0 | total=249 | Recognized ingestion transaction type or synonym.
+COLUMN VALIDATION PGA_gul_2026_05.csv | PARTY_CODE | WARN | valid=240 | invalid=9 | total=249 | Nonblank code matching ASCII letters, digits, underscore or hyphen after uppercasing.
+COLUMN VALIDATION PGA_gul_2026_05.csv | PARTY_NAME | PASS | valid=249 | invalid=0 | total=249 | Optional text.
+COLUMN VALIDATION PGA_gul_2026_05.csv | MOBILE | PASS | valid=249 | invalid=0 | total=249 | Optional phone text: digits, spaces, parentheses and hyphens, with an optional leading plus; at least one digit.
+COLUMN VALIDATION PGA_gul_2026_05.csv | VILLAGE | PASS | valid=249 | invalid=0 | total=249 | Optional text.
+COLUMN VALIDATION PGA_gul_2026_05.csv | VARIETY | PASS | valid=249 | invalid=0 | total=249 | Nonblank variety recognized by the supplied pack normalizer.
+COLUMN VALIDATION PGA_gul_2026_05.csv | GRADE | PASS | valid=249 | invalid=0 | total=249 | Nonblank grade recognized by the supplied grade normalizer.
+COLUMN VALIDATION PGA_gul_2026_05.csv | QTY | PASS | valid=249 | invalid=0 | total=249 | Required finite positive number parsed by the supplied number parser.
+COLUMN VALIDATION PGA_gul_2026_05.csv | UNIT | PASS | valid=249 | invalid=0 | total=249 | Nonblank unit recognized by the supplied quantity converter.
+COLUMN VALIDATION PGA_gul_2026_05.csv | RATE | PASS | valid=249 | invalid=0 | total=249 | Required finite positive number parsed by the supplied number parser.
+COLUMN VALIDATION PGA_gul_2026_05.csv | AMOUNT | PASS | valid=249 | invalid=0 | total=249 | Optional finite nonnegative number parsed by the supplied number parser.
+COLUMN VALIDATION PGA_gul_2026_05.csv | MARKET | PASS | valid=249 | invalid=0 | total=249 | Optional text.
+COLUMN VALIDATION PGA_gul_2026_05.csv | PAY_DATE | PASS | valid=249 | invalid=0 | total=249 | Optional date parseable by the supplied date parser.
+COLUMN VALIDATION PGA_gul_2026_05.csv | REMARKS | PASS | valid=249 | invalid=0 | total=249 | Optional text.
+COLUMN VALIDATION PGA_gul_2026_05.csv | COMMISSION | PASS | valid=249 | invalid=0 | total=249 | Optional finite nonnegative number parsed by the supplied number parser.
+COLUMN VALIDATION PGA_gul_2026_05.csv | HAMALI | PASS | valid=249 | invalid=0 | total=249 | Optional finite nonnegative number parsed by the supplied number parser.
+COLUMN VALIDATION PGA_gul_2026_06.csv | TXN_NO | PASS | valid=126 | invalid=0 | total=126 | Nonblank transaction identifier.
+COLUMN VALIDATION PGA_gul_2026_06.csv | TXN_DATE | PASS | valid=126 | invalid=0 | total=126 | Required date parseable by the supplied date parser.
+COLUMN VALIDATION PGA_gul_2026_06.csv | TYPE | PASS | valid=126 | invalid=0 | total=126 | Recognized ingestion transaction type or synonym.
+COLUMN VALIDATION PGA_gul_2026_06.csv | PARTY_CODE | WARN | valid=125 | invalid=1 | total=126 | Nonblank code matching ASCII letters, digits, underscore or hyphen after uppercasing.
+COLUMN VALIDATION PGA_gul_2026_06.csv | PARTY_NAME | PASS | valid=126 | invalid=0 | total=126 | Optional text.
+COLUMN VALIDATION PGA_gul_2026_06.csv | MOBILE | PASS | valid=126 | invalid=0 | total=126 | Optional phone text: digits, spaces, parentheses and hyphens, with an optional leading plus; at least one digit.
+COLUMN VALIDATION PGA_gul_2026_06.csv | VILLAGE | PASS | valid=126 | invalid=0 | total=126 | Optional text.
+COLUMN VALIDATION PGA_gul_2026_06.csv | VARIETY | PASS | valid=126 | invalid=0 | total=126 | Nonblank variety recognized by the supplied pack normalizer.
+COLUMN VALIDATION PGA_gul_2026_06.csv | GRADE | PASS | valid=126 | invalid=0 | total=126 | Nonblank grade recognized by the supplied grade normalizer.
+COLUMN VALIDATION PGA_gul_2026_06.csv | QTY | PASS | valid=126 | invalid=0 | total=126 | Required finite positive number parsed by the supplied number parser.
+COLUMN VALIDATION PGA_gul_2026_06.csv | UNIT | PASS | valid=126 | invalid=0 | total=126 | Nonblank unit recognized by the supplied quantity converter.
+COLUMN VALIDATION PGA_gul_2026_06.csv | RATE | PASS | valid=126 | invalid=0 | total=126 | Required finite positive number parsed by the supplied number parser.
+COLUMN VALIDATION PGA_gul_2026_06.csv | AMOUNT | PASS | valid=126 | invalid=0 | total=126 | Optional finite nonnegative number parsed by the supplied number parser.
+COLUMN VALIDATION PGA_gul_2026_06.csv | MARKET | PASS | valid=126 | invalid=0 | total=126 | Optional text.
+COLUMN VALIDATION PGA_gul_2026_06.csv | PAY_DATE | PASS | valid=126 | invalid=0 | total=126 | Optional date parseable by the supplied date parser.
+COLUMN VALIDATION PGA_gul_2026_06.csv | REMARKS | PASS | valid=126 | invalid=0 | total=126 | Optional text.
+COLUMN VALIDATION PGA_gul_2026_06.csv | COMMISSION | PASS | valid=126 | invalid=0 | total=126 | Optional finite nonnegative number parsed by the supplied number parser.
+COLUMN VALIDATION PGA_gul_2026_06.csv | HAMALI | PASS | valid=126 | invalid=0 | total=126 | Optional finite nonnegative number parsed by the supplied number parser.
+COLUMN VALIDATION PGA_gul_2026_07.csv | TXN_NO | PASS | valid=116 | invalid=0 | total=116 | Nonblank transaction identifier.
+COLUMN VALIDATION PGA_gul_2026_07.csv | TXN_DATE | PASS | valid=116 | invalid=0 | total=116 | Required date parseable by the supplied date parser.
+COLUMN VALIDATION PGA_gul_2026_07.csv | TYPE | PASS | valid=116 | invalid=0 | total=116 | Recognized ingestion transaction type or synonym.
+COLUMN VALIDATION PGA_gul_2026_07.csv | PARTY_CODE | WARN | valid=110 | invalid=6 | total=116 | Nonblank code matching ASCII letters, digits, underscore or hyphen after uppercasing.
+COLUMN VALIDATION PGA_gul_2026_07.csv | PARTY_NAME | PASS | valid=116 | invalid=0 | total=116 | Optional text.
+COLUMN VALIDATION PGA_gul_2026_07.csv | MOBILE | PASS | valid=116 | invalid=0 | total=116 | Optional phone text: digits, spaces, parentheses and hyphens, with an optional leading plus; at least one digit.
+COLUMN VALIDATION PGA_gul_2026_07.csv | VILLAGE | PASS | valid=116 | invalid=0 | total=116 | Optional text.
+COLUMN VALIDATION PGA_gul_2026_07.csv | VARIETY | PASS | valid=116 | invalid=0 | total=116 | Nonblank variety recognized by the supplied pack normalizer.
+COLUMN VALIDATION PGA_gul_2026_07.csv | GRADE | PASS | valid=116 | invalid=0 | total=116 | Nonblank grade recognized by the supplied grade normalizer.
+COLUMN VALIDATION PGA_gul_2026_07.csv | QTY | PASS | valid=116 | invalid=0 | total=116 | Required finite positive number parsed by the supplied number parser.
+COLUMN VALIDATION PGA_gul_2026_07.csv | UNIT | PASS | valid=116 | invalid=0 | total=116 | Nonblank unit recognized by the supplied quantity converter.
+COLUMN VALIDATION PGA_gul_2026_07.csv | RATE | PASS | valid=116 | invalid=0 | total=116 | Required finite positive number parsed by the supplied number parser.
+COLUMN VALIDATION PGA_gul_2026_07.csv | AMOUNT | PASS | valid=116 | invalid=0 | total=116 | Optional finite nonnegative number parsed by the supplied number parser.
+COLUMN VALIDATION PGA_gul_2026_07.csv | MARKET | PASS | valid=116 | invalid=0 | total=116 | Optional text.
+COLUMN VALIDATION PGA_gul_2026_07.csv | PAY_DATE | PASS | valid=116 | invalid=0 | total=116 | Optional date parseable by the supplied date parser.
+COLUMN VALIDATION PGA_gul_2026_07.csv | REMARKS | PASS | valid=116 | invalid=0 | total=116 | Optional text.
+COLUMN VALIDATION PGA_gul_2026_07.csv | COMMISSION | PASS | valid=116 | invalid=0 | total=116 | Optional finite nonnegative number parsed by the supplied number parser.
+COLUMN VALIDATION PGA_gul_2026_07.csv | HAMALI | PASS | valid=116 | invalid=0 | total=116 | Optional finite nonnegative number parsed by the supplied number parser.
+COLUMN VALIDATION PGA_gul_2026_08.csv | TXN_NO | PASS | valid=128 | invalid=0 | total=128 | Nonblank transaction identifier.
+COLUMN VALIDATION PGA_gul_2026_08.csv | TXN_DATE | PASS | valid=128 | invalid=0 | total=128 | Required date parseable by the supplied date parser.
+COLUMN VALIDATION PGA_gul_2026_08.csv | TYPE | PASS | valid=128 | invalid=0 | total=128 | Recognized ingestion transaction type or synonym.
+COLUMN VALIDATION PGA_gul_2026_08.csv | PARTY_CODE | WARN | valid=125 | invalid=3 | total=128 | Nonblank code matching ASCII letters, digits, underscore or hyphen after uppercasing.
+COLUMN VALIDATION PGA_gul_2026_08.csv | PARTY_NAME | PASS | valid=128 | invalid=0 | total=128 | Optional text.
+COLUMN VALIDATION PGA_gul_2026_08.csv | MOBILE | PASS | valid=128 | invalid=0 | total=128 | Optional phone text: digits, spaces, parentheses and hyphens, with an optional leading plus; at least one digit.
+COLUMN VALIDATION PGA_gul_2026_08.csv | VILLAGE | PASS | valid=128 | invalid=0 | total=128 | Optional text.
+COLUMN VALIDATION PGA_gul_2026_08.csv | VARIETY | PASS | valid=128 | invalid=0 | total=128 | Nonblank variety recognized by the supplied pack normalizer.
+COLUMN VALIDATION PGA_gul_2026_08.csv | GRADE | PASS | valid=128 | invalid=0 | total=128 | Nonblank grade recognized by the supplied grade normalizer.
+COLUMN VALIDATION PGA_gul_2026_08.csv | QTY | PASS | valid=128 | invalid=0 | total=128 | Required finite positive number parsed by the supplied number parser.
+COLUMN VALIDATION PGA_gul_2026_08.csv | UNIT | PASS | valid=128 | invalid=0 | total=128 | Nonblank unit recognized by the supplied quantity converter.
+COLUMN VALIDATION PGA_gul_2026_08.csv | RATE | PASS | valid=128 | invalid=0 | total=128 | Required finite positive number parsed by the supplied number parser.
+COLUMN VALIDATION PGA_gul_2026_08.csv | AMOUNT | PASS | valid=128 | invalid=0 | total=128 | Optional finite nonnegative number parsed by the supplied number parser.
+COLUMN VALIDATION PGA_gul_2026_08.csv | MARKET | PASS | valid=128 | invalid=0 | total=128 | Optional text.
+COLUMN VALIDATION PGA_gul_2026_08.csv | PAY_DATE | PASS | valid=128 | invalid=0 | total=128 | Optional date parseable by the supplied date parser.
+COLUMN VALIDATION PGA_gul_2026_08.csv | REMARKS | PASS | valid=128 | invalid=0 | total=128 | Optional text.
+COLUMN VALIDATION PGA_gul_2026_08.csv | COMMISSION | PASS | valid=128 | invalid=0 | total=128 | Optional finite nonnegative number parsed by the supplied number parser.
+COLUMN VALIDATION PGA_gul_2026_08.csv | HAMALI | PASS | valid=128 | invalid=0 | total=128 | Optional finite nonnegative number parsed by the supplied number parser.
+COLUMN VALIDATION PGA_gul_2026_09.csv | TXN_NO | PASS | valid=241 | invalid=0 | total=241 | Nonblank transaction identifier.
+COLUMN VALIDATION PGA_gul_2026_09.csv | TXN_DATE | PASS | valid=241 | invalid=0 | total=241 | Required date parseable by the supplied date parser.
+COLUMN VALIDATION PGA_gul_2026_09.csv | TYPE | PASS | valid=241 | invalid=0 | total=241 | Recognized ingestion transaction type or synonym.
+COLUMN VALIDATION PGA_gul_2026_09.csv | PARTY_CODE | WARN | valid=229 | invalid=12 | total=241 | Nonblank code matching ASCII letters, digits, underscore or hyphen after uppercasing.
+COLUMN VALIDATION PGA_gul_2026_09.csv | PARTY_NAME | PASS | valid=241 | invalid=0 | total=241 | Optional text.
+COLUMN VALIDATION PGA_gul_2026_09.csv | MOBILE | PASS | valid=241 | invalid=0 | total=241 | Optional phone text: digits, spaces, parentheses and hyphens, with an optional leading plus; at least one digit.
+COLUMN VALIDATION PGA_gul_2026_09.csv | VILLAGE | PASS | valid=241 | invalid=0 | total=241 | Optional text.
+COLUMN VALIDATION PGA_gul_2026_09.csv | VARIETY | PASS | valid=241 | invalid=0 | total=241 | Nonblank variety recognized by the supplied pack normalizer.
+COLUMN VALIDATION PGA_gul_2026_09.csv | GRADE | PASS | valid=241 | invalid=0 | total=241 | Nonblank grade recognized by the supplied grade normalizer.
+COLUMN VALIDATION PGA_gul_2026_09.csv | QTY | PASS | valid=241 | invalid=0 | total=241 | Required finite positive number parsed by the supplied number parser.
+COLUMN VALIDATION PGA_gul_2026_09.csv | UNIT | PASS | valid=241 | invalid=0 | total=241 | Nonblank unit recognized by the supplied quantity converter.
+COLUMN VALIDATION PGA_gul_2026_09.csv | RATE | PASS | valid=241 | invalid=0 | total=241 | Required finite positive number parsed by the supplied number parser.
+COLUMN VALIDATION PGA_gul_2026_09.csv | AMOUNT | PASS | valid=241 | invalid=0 | total=241 | Optional finite nonnegative number parsed by the supplied number parser.
+COLUMN VALIDATION PGA_gul_2026_09.csv | MARKET | PASS | valid=241 | invalid=0 | total=241 | Optional text.
+COLUMN VALIDATION PGA_gul_2026_09.csv | PAY_DATE | PASS | valid=241 | invalid=0 | total=241 | Optional date parseable by the supplied date parser.
+COLUMN VALIDATION PGA_gul_2026_09.csv | REMARKS | PASS | valid=241 | invalid=0 | total=241 | Optional text.
+COLUMN VALIDATION PGA_gul_2026_09.csv | COMMISSION | PASS | valid=241 | invalid=0 | total=241 | Optional finite nonnegative number parsed by the supplied number parser.
+COLUMN VALIDATION PGA_gul_2026_09.csv | HAMALI | PASS | valid=241 | invalid=0 | total=241 | Optional finite nonnegative number parsed by the supplied number parser.
+COLUMN VALIDATION PGA_gul_2026_10.csv | TXN_NO | PASS | valid=323 | invalid=0 | total=323 | Nonblank transaction identifier.
+COLUMN VALIDATION PGA_gul_2026_10.csv | TXN_DATE | PASS | valid=323 | invalid=0 | total=323 | Required date parseable by the supplied date parser.
+COLUMN VALIDATION PGA_gul_2026_10.csv | TYPE | PASS | valid=323 | invalid=0 | total=323 | Recognized ingestion transaction type or synonym.
+COLUMN VALIDATION PGA_gul_2026_10.csv | PARTY_CODE | WARN | valid=309 | invalid=14 | total=323 | Nonblank code matching ASCII letters, digits, underscore or hyphen after uppercasing.
+COLUMN VALIDATION PGA_gul_2026_10.csv | PARTY_NAME | PASS | valid=323 | invalid=0 | total=323 | Optional text.
+COLUMN VALIDATION PGA_gul_2026_10.csv | MOBILE | PASS | valid=323 | invalid=0 | total=323 | Optional phone text: digits, spaces, parentheses and hyphens, with an optional leading plus; at least one digit.
+COLUMN VALIDATION PGA_gul_2026_10.csv | VILLAGE | PASS | valid=323 | invalid=0 | total=323 | Optional text.
+COLUMN VALIDATION PGA_gul_2026_10.csv | VARIETY | PASS | valid=323 | invalid=0 | total=323 | Nonblank variety recognized by the supplied pack normalizer.
+COLUMN VALIDATION PGA_gul_2026_10.csv | GRADE | PASS | valid=323 | invalid=0 | total=323 | Nonblank grade recognized by the supplied grade normalizer.
+COLUMN VALIDATION PGA_gul_2026_10.csv | QTY | PASS | valid=323 | invalid=0 | total=323 | Required finite positive number parsed by the supplied number parser.
+COLUMN VALIDATION PGA_gul_2026_10.csv | UNIT | PASS | valid=323 | invalid=0 | total=323 | Nonblank unit recognized by the supplied quantity converter.
+COLUMN VALIDATION PGA_gul_2026_10.csv | RATE | PASS | valid=323 | invalid=0 | total=323 | Required finite positive number parsed by the supplied number parser.
+COLUMN VALIDATION PGA_gul_2026_10.csv | AMOUNT | PASS | valid=323 | invalid=0 | total=323 | Optional finite nonnegative number parsed by the supplied number parser.
+COLUMN VALIDATION PGA_gul_2026_10.csv | MARKET | PASS | valid=323 | invalid=0 | total=323 | Optional text.
+COLUMN VALIDATION PGA_gul_2026_10.csv | PAY_DATE | PASS | valid=323 | invalid=0 | total=323 | Optional date parseable by the supplied date parser.
+COLUMN VALIDATION PGA_gul_2026_10.csv | REMARKS | PASS | valid=323 | invalid=0 | total=323 | Optional text.
+COLUMN VALIDATION PGA_gul_2026_10.csv | COMMISSION | PASS | valid=323 | invalid=0 | total=323 | Optional finite nonnegative number parsed by the supplied number parser.
+COLUMN VALIDATION PGA_gul_2026_10.csv | HAMALI | PASS | valid=323 | invalid=0 | total=323 | Optional finite nonnegative number parsed by the supplied number parser.
+COLUMN VALIDATION PGA_gul_2026_11.csv | TXN_NO | PASS | valid=524 | invalid=0 | total=524 | Nonblank transaction identifier.
+COLUMN VALIDATION PGA_gul_2026_11.csv | TXN_DATE | PASS | valid=524 | invalid=0 | total=524 | Required date parseable by the supplied date parser.
+COLUMN VALIDATION PGA_gul_2026_11.csv | TYPE | PASS | valid=524 | invalid=0 | total=524 | Recognized ingestion transaction type or synonym.
+COLUMN VALIDATION PGA_gul_2026_11.csv | PARTY_CODE | WARN | valid=509 | invalid=15 | total=524 | Nonblank code matching ASCII letters, digits, underscore or hyphen after uppercasing.
+COLUMN VALIDATION PGA_gul_2026_11.csv | PARTY_NAME | PASS | valid=524 | invalid=0 | total=524 | Optional text.
+COLUMN VALIDATION PGA_gul_2026_11.csv | MOBILE | PASS | valid=524 | invalid=0 | total=524 | Optional phone text: digits, spaces, parentheses and hyphens, with an optional leading plus; at least one digit.
+COLUMN VALIDATION PGA_gul_2026_11.csv | VILLAGE | PASS | valid=524 | invalid=0 | total=524 | Optional text.
+COLUMN VALIDATION PGA_gul_2026_11.csv | VARIETY | PASS | valid=524 | invalid=0 | total=524 | Nonblank variety recognized by the supplied pack normalizer.
+COLUMN VALIDATION PGA_gul_2026_11.csv | GRADE | PASS | valid=524 | invalid=0 | total=524 | Nonblank grade recognized by the supplied grade normalizer.
+COLUMN VALIDATION PGA_gul_2026_11.csv | QTY | PASS | valid=524 | invalid=0 | total=524 | Required finite positive number parsed by the supplied number parser.
+COLUMN VALIDATION PGA_gul_2026_11.csv | UNIT | PASS | valid=524 | invalid=0 | total=524 | Nonblank unit recognized by the supplied quantity converter.
+COLUMN VALIDATION PGA_gul_2026_11.csv | RATE | PASS | valid=524 | invalid=0 | total=524 | Required finite positive number parsed by the supplied number parser.
+COLUMN VALIDATION PGA_gul_2026_11.csv | AMOUNT | PASS | valid=524 | invalid=0 | total=524 | Optional finite nonnegative number parsed by the supplied number parser.
+COLUMN VALIDATION PGA_gul_2026_11.csv | MARKET | PASS | valid=524 | invalid=0 | total=524 | Optional text.
+COLUMN VALIDATION PGA_gul_2026_11.csv | PAY_DATE | PASS | valid=524 | invalid=0 | total=524 | Optional date parseable by the supplied date parser.
+COLUMN VALIDATION PGA_gul_2026_11.csv | REMARKS | PASS | valid=524 | invalid=0 | total=524 | Optional text.
+COLUMN VALIDATION PGA_gul_2026_11.csv | COMMISSION | PASS | valid=524 | invalid=0 | total=524 | Optional finite nonnegative number parsed by the supplied number parser.
+COLUMN VALIDATION PGA_gul_2026_11.csv | HAMALI | PASS | valid=524 | invalid=0 | total=524 | Optional finite nonnegative number parsed by the supplied number parser.
+Found 12 client file(s):
+PGA_gul_2025_12.csv: raw=580 | loaded=0 | corrected=539 | quarantined=41 | ok=True
+PGA_gul_2026_01.csv: raw=594 | loaded=0 | corrected=559 | quarantined=35 | ok=True
+PGA_gul_2026_02.csv: raw=604 | loaded=0 | corrected=576 | quarantined=28 | ok=True
+PGA_gul_2026_03.csv: raw=442 | loaded=0 | corrected=416 | quarantined=26 | ok=True
+PGA_gul_2026_04.csv: raw=327 | loaded=0 | corrected=302 | quarantined=25 | ok=True
+PGA_gul_2026_05.csv: raw=249 | loaded=0 | corrected=233 | quarantined=16 | ok=True
+PGA_gul_2026_06.csv: raw=126 | loaded=0 | corrected=120 | quarantined=6 | ok=True
+PGA_gul_2026_07.csv: raw=116 | loaded=0 | corrected=103 | quarantined=13 | ok=True
+PGA_gul_2026_08.csv: raw=128 | loaded=0 | corrected=121 | quarantined=7 | ok=True
+PGA_gul_2026_09.csv: raw=241 | loaded=0 | corrected=227 | quarantined=14 | ok=True
+PGA_gul_2026_10.csv: raw=323 | loaded=0 | corrected=305 | quarantined=18 | ok=True
+PGA_gul_2026_11.csv: raw=524 | loaded=0 | corrected=504 | quarantined=20 | ok=True
+Saved clean Parquet (4005 rows) to C:\Users\abhin\Documents\Logic-Veda\HarvestIQ-Phase-1-Team-9\data\clean\auctions_clean.parquet
+
+--- STEP: VALIDATE ---
+VALIDATION PASSED: 4005 clean rows verified across 12 files.
+
+--- STEP: LOAD_PUBLIC_PRICES ---
+Reading public prices from: Daily Price Arrival Report-27-12-2025 to 26-12-2026 for Maharashtra.csv
+Public prices: raw_rows=223, invalid_rows_removed=0, duplicate_dates_removed=0, valid_unique_dates=223
+Project window 2025-12-01..2026-11-30 (inclusive): calendar_days=365, reported_dates=201, missing_dates=164, valid_dates_outside_window=22; prices=C:\Users\abhin\Documents\Logic-Veda\HarvestIQ-Phase-1-Team-9\data\clean\public_prices_clean.parquet; missing=C:\Users\abhin\Documents\Logic-Veda\HarvestIQ-Phase-1-Team-9\data\clean\public_missing_days.csv
+Raw report window 2025-12-27..2026-12-26 (inclusive): calendar_days=365, reported_dates=223, missing_dates=142, valid_dates_outside_window=0; prices=C:\Users\abhin\Documents\Logic-Veda\HarvestIQ-Phase-1-Team-9\data\clean\public_prices_report_window.parquet; missing=C:\Users\abhin\Documents\Logic-Veda\HarvestIQ-Phase-1-Team-9\data\clean\public_report_window_missing_days.csv
+
+--- STEP: BUILD_SQL ---
+
+--- STEP: BUILD_METRICS ---
+Trader sales reconciliation: 799 = 132 matched + 667 unpaired
+Exported one-to-one matched_sales: 132 rows -> C:\Users\abhin\Documents\Logic-Veda\HarvestIQ-Phase-1-Team-9\data\clean\matched_sales.csv
+Exported unpaired_sales: 667 rows -> C:\Users\abhin\Documents\Logic-Veda\HarvestIQ-Phase-1-Team-9\data\clean\unpaired_sales.csv
+Built metric_r12_price_fairness: 143 rows
+Built metric_r13_commission_hamali: 209 rows
+Built metric_r14_r16_r17_trader_dues: 46 rows
+Built metric_r16_trader_ledger: 60 rows
+Built metric_r15_arrivals: 120 rows
+Built metric_powder_summary: 36 rows
+
+--- STEP: TESTS ---
+============================= test session starts =============================
+platform win32 -- Python 3.13.7, pytest-9.2.0, pluggy-1.7.0 -- C:\Users\abhin\Documents\Logic-Veda\HarvestIQ-Phase-1-Team-9\.venv\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: C:\Users\abhin\Documents\Logic-Veda\HarvestIQ-Phase-1-Team-9
+plugins: anyio-4.16.0, typeguard-4.7.0
+collecting ... collected 88 items
+
+tests/test_acceptance.py::test_clean_parquet_exists_and_valid PASSED     [  1%]
+tests/test_acceptance.py::test_no_forbidden_pii_columns PASSED           [  2%]
+tests/test_acceptance.py::test_powder_excluded_from_agmarknet PASSED     [  3%]
+tests/test_acceptance.py::test_reconciliation_balances PASSED            [  4%]
+tests/test_acceptance.py::test_matched_sales_include_patti_quantities_and_reconcile PASSED [  5%]
+tests/test_acceptance.py::test_duckdb_metric_tables_populated PASSED     [  6%]
+tests/test_matching_audit.py::test_persisted_duplicate_patti_review PASSED [  7%]
+tests/test_matching_audit.py::test_sale_partition_and_schema PASSED      [  9%]
+tests/test_matching_audit.py::test_each_matching_row_and_greedy_preference PASSED [ 10%]
+tests/test_matching_audit.py::test_primary_csvs_match_database PASSED    [ 11%]
+tests/test_matching_audit.py::test_supplement_is_exactly_one_row_per_match PASSED [ 12%]
+tests/test_matching_audit.py::test_canonical_mart_is_matched_sales_only PASSED [ 13%]
+tests/test_matching_audit.py::test_unpaired_vikri_mirrors_unpaired_sales PASSED [ 14%]
+tests/test_matching_audit.py::test_confirmed_demo_rows_quarantined_and_original_pattis_retained PASSED [ 15%]
+tests/test_matching_audit.py::test_blank_party_code_rows_quarantined_and_excluded PASSED [ 17%]
+tests/test_matching_audit.py::test_public_report_window_complement_and_proxy PASSED [ 18%]
+tests/test_matching_audit.py::test_builder_creates_aligned_default_outputs_in_isolation PASSED [ 19%]
+tests/test_matching_audit.py::test_fresh_warehouse_builds_matching_and_metrics PASSED [ 20%]
+tests/test_matching_audit.py::test_synthetic_tie_breaks_boundaries_and_repeatability PASSED [ 21%]
+tests/test_matching_audit.py::test_duplicate_ids_held_for_review_and_unpaired_reasons PASSED [ 22%]
+tests/test_public_report_window.py::test_real_raw_rows_and_windows_in_memory PASSED [ 23%]
+tests/test_public_report_window.py::test_existing_project_output_and_fact_unchanged PASSED [ 25%]
+tests/test_public_report_window.py::test_rebuilt_report_artifacts PASSED [ 26%]
+tests/test_public_report_window.py::test_synthetic_invalid_duplicate_and_window_boundaries PASSED [ 27%]
+tests/test_raw_column_validation.py::test_each_column_counts_valid_and_invalid_values[TXN_NO-valid0-invalid0] PASSED [ 28%]
+tests/test_raw_column_validation.py::test_each_column_counts_valid_and_invalid_values[TXN_DATE-valid1-invalid1] PASSED [ 29%]
+tests/test_raw_column_validation.py::test_each_column_counts_valid_and_invalid_values[TYPE-valid2-invalid2] PASSED [ 30%]
+tests/test_raw_column_validation.py::test_each_column_counts_valid_and_invalid_values[PARTY_CODE-valid3-invalid3] PASSED [ 31%]
+tests/test_raw_column_validation.py::test_each_column_counts_valid_and_invalid_values[PARTY_NAME-valid4-invalid4] PASSED [ 32%]
+tests/test_raw_column_validation.py::test_each_column_counts_valid_and_invalid_values[MOBILE-valid5-invalid5] PASSED [ 34%]
+tests/test_raw_column_validation.py::test_each_column_counts_valid_and_invalid_values[VILLAGE-valid6-invalid6] PASSED [ 35%]
+tests/test_raw_column_validation.py::test_each_column_counts_valid_and_invalid_values[VARIETY-valid7-invalid7] PASSED [ 36%]
+tests/test_raw_column_validation.py::test_each_column_counts_valid_and_invalid_values[GRADE-valid8-invalid8] PASSED [ 37%]
+tests/test_raw_column_validation.py::test_each_column_counts_valid_and_invalid_values[QTY-valid9-invalid9] PASSED [ 38%]
+tests/test_raw_column_validation.py::test_each_column_counts_valid_and_invalid_values[UNIT-valid10-invalid10] PASSED [ 39%]
+tests/test_raw_column_validation.py::test_each_column_counts_valid_and_invalid_values[RATE-valid11-invalid11] PASSED [ 40%]
+tests/test_raw_column_validation.py::test_each_column_counts_valid_and_invalid_values[AMOUNT-valid12-invalid12] PASSED [ 42%]
+tests/test_raw_column_validation.py::test_each_column_counts_valid_and_invalid_values[MARKET-valid13-invalid13] PASSED [ 43%]
+tests/test_raw_column_validation.py::test_each_column_counts_valid_and_invalid_values[PAY_DATE-valid14-invalid14] PASSED [ 44%]
+tests/test_raw_column_validation.py::test_each_column_counts_valid_and_invalid_values[REMARKS-valid15-invalid15] PASSED [ 45%]
+tests/test_raw_column_validation.py::test_each_column_counts_valid_and_invalid_values[COMMISSION-valid16-invalid16] PASSED [ 46%]
+tests/test_raw_column_validation.py::test_each_column_counts_valid_and_invalid_values[HAMALI-valid17-invalid17] PASSED [ 47%]
+tests/test_raw_column_validation.py::test_optional_blank_values_are_valid[PARTY_NAME] PASSED [ 48%]
+tests/test_raw_column_validation.py::test_optional_blank_values_are_valid[MOBILE] PASSED [ 50%]
+tests/test_raw_column_validation.py::test_optional_blank_values_are_valid[VILLAGE] PASSED [ 51%]
+tests/test_raw_column_validation.py::test_optional_blank_values_are_valid[AMOUNT] PASSED [ 52%]
+tests/test_raw_column_validation.py::test_optional_blank_values_are_valid[MARKET] PASSED [ 53%]
+tests/test_raw_column_validation.py::test_optional_blank_values_are_valid[PAY_DATE] PASSED [ 54%]
+tests/test_raw_column_validation.py::test_optional_blank_values_are_valid[REMARKS] PASSED [ 55%]
+tests/test_raw_column_validation.py::test_optional_blank_values_are_valid[COMMISSION] PASSED [ 56%]
+tests/test_raw_column_validation.py::test_optional_blank_values_are_valid[HAMALI] PASSED [ 57%]
+tests/test_raw_column_validation.py::test_header_normalization_and_empty_frame PASSED [ 59%]
+tests/test_raw_column_validation.py::test_schema_errors_have_nullable_counts_and_safe_unknown_placeholders PASSED [ 60%]
+tests/test_raw_column_validation.py::test_report_suppresses_input_values_and_parser_warnings PASSED [ 61%]
+tests/test_raw_column_validation.py::test_ingestion_audit_is_observational_and_precedes_processing PASSED [ 62%]
+tests/test_raw_column_validation.py::test_ingestion_missing_header_reports_before_failing_without_clean_outputs PASSED [ 63%]
+tests/test_raw_column_validation.py::test_ingestion_exact_duplicate_csv_header_is_not_silently_renamed PASSED [ 64%]
+tests/test_raw_row_accounting.py::test_actual_source_rows_form_exact_outcome_partition PASSED [ 65%]
+tests/test_raw_row_accounting.py::test_actual_status_snapshots_and_file_reconciliation PASSED [ 67%]
+tests/test_raw_row_accounting.py::test_synthetic_accounting_baseline PASSED [ 68%]
+tests/test_raw_row_accounting.py::test_rejects_corrupted_accounting[duplicate_ledger_key] PASSED [ 69%]
+tests/test_raw_row_accounting.py::test_rejects_corrupted_accounting[duplicate_clean_key] PASSED [ 70%]
+tests/test_raw_row_accounting.py::test_rejects_corrupted_accounting[missing_key] PASSED [ 71%]
+tests/test_raw_row_accounting.py::test_rejects_corrupted_accounting[invalid_status] PASSED [ 72%]
+tests/test_raw_row_accounting.py::test_rejects_corrupted_accounting[unclassified_status] PASSED [ 73%]
+tests/test_raw_row_accounting.py::test_rejects_corrupted_accounting[whitespace_reason] PASSED [ 75%]
+tests/test_raw_row_accounting.py::test_rejects_corrupted_accounting[null_reason] PASSED [ 76%]
+tests/test_raw_row_accounting.py::test_rejects_corrupted_accounting[wrong_clean_status] PASSED [ 77%]
+tests/test_raw_row_accounting.py::test_rejects_corrupted_accounting[wrong_quarantine_status] PASSED [ 78%]
+tests/test_raw_row_accounting.py::test_rejects_corrupted_accounting[incorrect_final_count] PASSED [ 79%]
+tests/test_raw_row_accounting.py::test_rejects_corrupted_accounting[incorrect_initial_count] PASSED [ 80%]
+tests/test_raw_row_accounting.py::test_rejects_corrupted_accounting[missing_count] PASSED [ 81%]
+tests/test_raw_row_accounting.py::test_rejects_corrupted_accounting[duplicate_count] PASSED [ 82%]
+tests/test_raw_row_accounting.py::test_rejects_corrupted_accounting[mismatch_source_row] PASSED [ 84%]
+tests/test_raw_row_accounting.py::test_rejects_corrupted_accounting[overlapping_outcomes] PASSED [ 85%]
+tests/test_raw_row_accounting.py::test_rejects_corrupted_accounting[null_source_file] PASSED [ 86%]
+tests/test_raw_row_accounting.py::test_rejects_corrupted_accounting[invalid_source_row] PASSED [ 87%]
+tests/test_raw_row_accounting.py::test_rejects_corrupted_accounting[reconciliation_per_file] PASSED [ 88%]
+tests/test_raw_row_accounting.py::test_rejects_corrupted_accounting[false_reconciliation] PASSED [ 89%]
+tests/test_raw_row_accounting.py::test_duplicate_basenames_rejected_before_ingestion PASSED [ 90%]
+tests/test_raw_row_accounting.py::test_warehouse_raw_table_view_and_constraints PASSED [ 92%]
+tests/test_transforms.py::test_parse_date_day_first_and_iso PASSED       [ 93%]
+tests/test_transforms.py::test_normalize_pack_synonyms PASSED            [ 94%]
+tests/test_transforms.py::test_normalize_grade_synonyms PASSED           [ 95%]
+tests/test_transforms.py::test_convert_qty_qtl PASSED                    [ 96%]
+tests/test_transforms.py::test_to_float_cleans_currency_and_percent PASSED [ 97%]
+tests/test_transforms.py::test_own_sale_and_test_row_flags PASSED        [ 98%]
+tests/test_transforms.py::test_confirmed_demo_name_quarantined_before_duplicate_handling PASSED [100%]
+
+============================= 88 passed in 16.55s =============================
+
+=== Run COMPLETED successfully. Log saved to: logs\run_20261230_001112.log ===

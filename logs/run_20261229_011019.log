@@ -1,0 +1,62 @@
+=== HarvestIQ Release 1.0 Run Started: 20261229_011019 ===
+
+--- STEP: INGEST ---
+Found 12 client file(s):
+PGA_gul_2025_12.csv: raw=580 | loaded=0 | corrected=539 | quarantined=41 | ok=True
+PGA_gul_2026_01.csv: raw=594 | loaded=0 | corrected=560 | quarantined=34 | ok=True
+PGA_gul_2026_02.csv: raw=604 | loaded=0 | corrected=577 | quarantined=27 | ok=True
+PGA_gul_2026_03.csv: raw=442 | loaded=0 | corrected=416 | quarantined=26 | ok=True
+PGA_gul_2026_04.csv: raw=327 | loaded=0 | corrected=302 | quarantined=25 | ok=True
+PGA_gul_2026_05.csv: raw=249 | loaded=0 | corrected=233 | quarantined=16 | ok=True
+PGA_gul_2026_06.csv: raw=126 | loaded=0 | corrected=120 | quarantined=6 | ok=True
+PGA_gul_2026_07.csv: raw=116 | loaded=0 | corrected=103 | quarantined=13 | ok=True
+PGA_gul_2026_08.csv: raw=128 | loaded=0 | corrected=121 | quarantined=7 | ok=True
+PGA_gul_2026_09.csv: raw=241 | loaded=0 | corrected=227 | quarantined=14 | ok=True
+PGA_gul_2026_10.csv: raw=323 | loaded=0 | corrected=305 | quarantined=18 | ok=True
+PGA_gul_2026_11.csv: raw=524 | loaded=0 | corrected=506 | quarantined=18 | ok=True
+Saved clean Parquet (4009 rows) to C:\Users\abhin\Documents\Logic-Veda\HarvestIQ-Phase-1-Team-9\data\clean\auctions_clean.parquet
+
+--- STEP: VALIDATE ---
+VALIDATION PASSED: 4009 clean rows verified across 12 files.
+
+--- STEP: LOAD_PUBLIC_PRICES ---
+Reading public prices from: Daily Price Arrival Report-27-12-2025 to 26-12-2026 for Maharashtra.csv
+Public prices loaded: raw=223, dup_dates_removed=0, outside_window=22, clean_saved=201 -> C:\Users\abhin\Documents\Logic-Veda\HarvestIQ-Phase-1-Team-9\data\clean\public_prices_clean.parquet
+Missing calendar dates logged: 164 -> C:\Users\abhin\Documents\Logic-Veda\HarvestIQ-Phase-1-Team-9\data\clean\public_missing_days.csv
+
+--- STEP: BUILD_SQL ---
+
+--- STEP: BUILD_METRICS ---
+Exported one-to-one matched_sales: 132 rows -> C:\Users\abhin\Documents\Logic-Veda\HarvestIQ-Phase-1-Team-9\data\clean\matched_sales.csv
+Exported unpaired_sales: 667 rows -> C:\Users\abhin\Documents\Logic-Veda\HarvestIQ-Phase-1-Team-9\data\clean\unpaired_sales.csv
+Built metric_r12_price_fairness: 143 rows
+Built metric_r13_commission_hamali: 209 rows
+Built metric_r14_r16_r17_trader_dues: 66 rows
+Built metric_r16_trader_ledger: 60 rows
+Built metric_r15_arrivals: 120 rows
+Built metric_powder_summary: 36 rows
+
+--- STEP: TESTS ---
+============================= test session starts =============================
+platform win32 -- Python 3.13.7, pytest-9.2.0, pluggy-1.7.0 -- C:\Users\abhin\Documents\Logic-Veda\HarvestIQ-Phase-1-Team-9\.venv\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: C:\Users\abhin\Documents\Logic-Veda\HarvestIQ-Phase-1-Team-9
+plugins: anyio-4.16.0, typeguard-4.7.0
+collecting ... collected 12 items
+
+tests/test_acceptance.py::test_clean_parquet_exists_and_valid PASSED     [  8%]
+tests/test_acceptance.py::test_no_forbidden_pii_columns PASSED           [ 16%]
+tests/test_acceptance.py::test_powder_excluded_from_agmarknet PASSED     [ 25%]
+tests/test_acceptance.py::test_reconciliation_balances PASSED            [ 33%]
+tests/test_acceptance.py::test_matched_sales_include_patti_quantities_and_reconcile PASSED [ 41%]
+tests/test_acceptance.py::test_duckdb_metric_tables_populated PASSED     [ 50%]
+tests/test_transforms.py::test_parse_date_day_first_and_iso PASSED       [ 58%]
+tests/test_transforms.py::test_normalize_pack_synonyms PASSED            [ 66%]
+tests/test_transforms.py::test_normalize_grade_synonyms PASSED           [ 75%]
+tests/test_transforms.py::test_convert_qty_qtl PASSED                    [ 83%]
+tests/test_transforms.py::test_to_float_cleans_currency_and_percent PASSED [ 91%]
+tests/test_transforms.py::test_own_sale_and_test_row_flags PASSED        [100%]
+
+============================= 12 passed in 0.83s ==============================
+
+=== Run COMPLETED successfully. Log saved to: logs\run_20261229_011019.log ===

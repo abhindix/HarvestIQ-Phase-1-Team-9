@@ -1,0 +1,107 @@
+=== HarvestIQ Release 1.0 Run Started: 20261229_233548 ===
+
+--- STEP: INGEST ---
+Found 12 client file(s):
+PGA_gul_2025_12.csv: raw=580 | loaded=0 | corrected=539 | quarantined=41 | ok=True
+PGA_gul_2026_01.csv: raw=594 | loaded=0 | corrected=559 | quarantined=35 | ok=True
+PGA_gul_2026_02.csv: raw=604 | loaded=0 | corrected=576 | quarantined=28 | ok=True
+PGA_gul_2026_03.csv: raw=442 | loaded=0 | corrected=416 | quarantined=26 | ok=True
+PGA_gul_2026_04.csv: raw=327 | loaded=0 | corrected=302 | quarantined=25 | ok=True
+PGA_gul_2026_05.csv: raw=249 | loaded=0 | corrected=233 | quarantined=16 | ok=True
+PGA_gul_2026_06.csv: raw=126 | loaded=0 | corrected=120 | quarantined=6 | ok=True
+PGA_gul_2026_07.csv: raw=116 | loaded=0 | corrected=103 | quarantined=13 | ok=True
+PGA_gul_2026_08.csv: raw=128 | loaded=0 | corrected=121 | quarantined=7 | ok=True
+PGA_gul_2026_09.csv: raw=241 | loaded=0 | corrected=227 | quarantined=14 | ok=True
+PGA_gul_2026_10.csv: raw=323 | loaded=0 | corrected=305 | quarantined=18 | ok=True
+PGA_gul_2026_11.csv: raw=524 | loaded=0 | corrected=504 | quarantined=20 | ok=True
+Saved clean Parquet (4005 rows) to C:\Users\abhin\Documents\Logic-Veda\HarvestIQ-Phase-1-Team-9\data\clean\auctions_clean.parquet
+
+--- STEP: VALIDATE ---
+VALIDATION PASSED: 4005 clean rows verified across 12 files.
+
+--- STEP: LOAD_PUBLIC_PRICES ---
+Reading public prices from: Daily Price Arrival Report-27-12-2025 to 26-12-2026 for Maharashtra.csv
+Public prices: raw_rows=223, invalid_rows_removed=0, duplicate_dates_removed=0, valid_unique_dates=223
+Project window 2025-12-01..2026-11-30 (inclusive): calendar_days=365, reported_dates=201, missing_dates=164, valid_dates_outside_window=22; prices=C:\Users\abhin\Documents\Logic-Veda\HarvestIQ-Phase-1-Team-9\data\clean\public_prices_clean.parquet; missing=C:\Users\abhin\Documents\Logic-Veda\HarvestIQ-Phase-1-Team-9\data\clean\public_missing_days.csv
+Raw report window 2025-12-27..2026-12-26 (inclusive): calendar_days=365, reported_dates=223, missing_dates=142, valid_dates_outside_window=0; prices=C:\Users\abhin\Documents\Logic-Veda\HarvestIQ-Phase-1-Team-9\data\clean\public_prices_report_window.parquet; missing=C:\Users\abhin\Documents\Logic-Veda\HarvestIQ-Phase-1-Team-9\data\clean\public_report_window_missing_days.csv
+
+--- STEP: BUILD_SQL ---
+
+--- STEP: BUILD_METRICS ---
+Trader sales reconciliation: 799 = 132 matched + 667 unpaired
+Exported one-to-one matched_sales: 132 rows -> C:\Users\abhin\Documents\Logic-Veda\HarvestIQ-Phase-1-Team-9\data\clean\matched_sales.csv
+Exported unpaired_sales: 667 rows -> C:\Users\abhin\Documents\Logic-Veda\HarvestIQ-Phase-1-Team-9\data\clean\unpaired_sales.csv
+Built metric_r12_price_fairness: 143 rows
+Built metric_r13_commission_hamali: 209 rows
+Built metric_r14_r16_r17_trader_dues: 46 rows
+Built metric_r16_trader_ledger: 60 rows
+Built metric_r15_arrivals: 120 rows
+Built metric_powder_summary: 36 rows
+
+--- STEP: TESTS ---
+============================= test session starts =============================
+platform win32 -- Python 3.13.7, pytest-9.2.0, pluggy-1.7.0 -- C:\Users\abhin\Documents\Logic-Veda\HarvestIQ-Phase-1-Team-9\.venv\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: C:\Users\abhin\Documents\Logic-Veda\HarvestIQ-Phase-1-Team-9
+plugins: anyio-4.16.0, typeguard-4.7.0
+collecting ... collected 55 items
+
+tests/test_acceptance.py::test_clean_parquet_exists_and_valid PASSED     [  1%]
+tests/test_acceptance.py::test_no_forbidden_pii_columns PASSED           [  3%]
+tests/test_acceptance.py::test_powder_excluded_from_agmarknet PASSED     [  5%]
+tests/test_acceptance.py::test_reconciliation_balances PASSED            [  7%]
+tests/test_acceptance.py::test_matched_sales_include_patti_quantities_and_reconcile PASSED [  9%]
+tests/test_acceptance.py::test_duckdb_metric_tables_populated PASSED     [ 10%]
+tests/test_matching_audit.py::test_persisted_duplicate_patti_review PASSED [ 12%]
+tests/test_matching_audit.py::test_sale_partition_and_schema PASSED      [ 14%]
+tests/test_matching_audit.py::test_each_matching_row_and_greedy_preference PASSED [ 16%]
+tests/test_matching_audit.py::test_primary_csvs_match_database PASSED    [ 18%]
+tests/test_matching_audit.py::test_supplement_is_exactly_one_row_per_match PASSED [ 20%]
+tests/test_matching_audit.py::test_canonical_mart_is_matched_sales_only PASSED [ 21%]
+tests/test_matching_audit.py::test_unpaired_vikri_mirrors_unpaired_sales PASSED [ 23%]
+tests/test_matching_audit.py::test_confirmed_demo_rows_quarantined_and_original_pattis_retained PASSED [ 25%]
+tests/test_matching_audit.py::test_blank_party_code_rows_quarantined_and_excluded PASSED [ 27%]
+tests/test_matching_audit.py::test_public_report_window_complement_and_proxy PASSED [ 29%]
+tests/test_matching_audit.py::test_builder_creates_aligned_default_outputs_in_isolation PASSED [ 30%]
+tests/test_matching_audit.py::test_fresh_warehouse_builds_matching_and_metrics PASSED [ 32%]
+tests/test_matching_audit.py::test_synthetic_tie_breaks_boundaries_and_repeatability PASSED [ 34%]
+tests/test_matching_audit.py::test_duplicate_ids_held_for_review_and_unpaired_reasons PASSED [ 36%]
+tests/test_public_report_window.py::test_real_raw_rows_and_windows_in_memory PASSED [ 38%]
+tests/test_public_report_window.py::test_existing_project_output_and_fact_unchanged PASSED [ 40%]
+tests/test_public_report_window.py::test_rebuilt_report_artifacts PASSED [ 41%]
+tests/test_public_report_window.py::test_synthetic_invalid_duplicate_and_window_boundaries PASSED [ 43%]
+tests/test_raw_row_accounting.py::test_actual_source_rows_form_exact_outcome_partition PASSED [ 45%]
+tests/test_raw_row_accounting.py::test_actual_status_snapshots_and_file_reconciliation PASSED [ 47%]
+tests/test_raw_row_accounting.py::test_synthetic_accounting_baseline PASSED [ 49%]
+tests/test_raw_row_accounting.py::test_rejects_corrupted_accounting[duplicate_ledger_key] PASSED [ 50%]
+tests/test_raw_row_accounting.py::test_rejects_corrupted_accounting[duplicate_clean_key] PASSED [ 52%]
+tests/test_raw_row_accounting.py::test_rejects_corrupted_accounting[missing_key] PASSED [ 54%]
+tests/test_raw_row_accounting.py::test_rejects_corrupted_accounting[invalid_status] PASSED [ 56%]
+tests/test_raw_row_accounting.py::test_rejects_corrupted_accounting[unclassified_status] PASSED [ 58%]
+tests/test_raw_row_accounting.py::test_rejects_corrupted_accounting[whitespace_reason] PASSED [ 60%]
+tests/test_raw_row_accounting.py::test_rejects_corrupted_accounting[null_reason] PASSED [ 61%]
+tests/test_raw_row_accounting.py::test_rejects_corrupted_accounting[wrong_clean_status] PASSED [ 63%]
+tests/test_raw_row_accounting.py::test_rejects_corrupted_accounting[wrong_quarantine_status] PASSED [ 65%]
+tests/test_raw_row_accounting.py::test_rejects_corrupted_accounting[incorrect_final_count] PASSED [ 67%]
+tests/test_raw_row_accounting.py::test_rejects_corrupted_accounting[incorrect_initial_count] PASSED [ 69%]
+tests/test_raw_row_accounting.py::test_rejects_corrupted_accounting[missing_count] PASSED [ 70%]
+tests/test_raw_row_accounting.py::test_rejects_corrupted_accounting[duplicate_count] PASSED [ 72%]
+tests/test_raw_row_accounting.py::test_rejects_corrupted_accounting[mismatch_source_row] PASSED [ 74%]
+tests/test_raw_row_accounting.py::test_rejects_corrupted_accounting[overlapping_outcomes] PASSED [ 76%]
+tests/test_raw_row_accounting.py::test_rejects_corrupted_accounting[null_source_file] PASSED [ 78%]
+tests/test_raw_row_accounting.py::test_rejects_corrupted_accounting[invalid_source_row] PASSED [ 80%]
+tests/test_raw_row_accounting.py::test_rejects_corrupted_accounting[reconciliation_per_file] PASSED [ 81%]
+tests/test_raw_row_accounting.py::test_rejects_corrupted_accounting[false_reconciliation] PASSED [ 83%]
+tests/test_raw_row_accounting.py::test_duplicate_basenames_rejected_before_ingestion PASSED [ 85%]
+tests/test_raw_row_accounting.py::test_warehouse_raw_table_view_and_constraints PASSED [ 87%]
+tests/test_transforms.py::test_parse_date_day_first_and_iso PASSED       [ 89%]
+tests/test_transforms.py::test_normalize_pack_synonyms PASSED            [ 90%]
+tests/test_transforms.py::test_normalize_grade_synonyms PASSED           [ 92%]
+tests/test_transforms.py::test_convert_qty_qtl PASSED                    [ 94%]
+tests/test_transforms.py::test_to_float_cleans_currency_and_percent PASSED [ 96%]
+tests/test_transforms.py::test_own_sale_and_test_row_flags PASSED        [ 98%]
+tests/test_transforms.py::test_confirmed_demo_name_quarantined_before_duplicate_handling PASSED [100%]
+
+============================= 55 passed in 15.34s =============================
+
+=== Run COMPLETED successfully. Log saved to: logs\run_20261229_233548.log ===
